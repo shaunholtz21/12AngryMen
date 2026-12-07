@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Playoff Picture</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="playoffs.css" />
+  <script src="playoffs.js" defer></script>
+</head>
+
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <header>
+      <nav class="nav">
+        <a href="../index.html" class="nav-title-main">Home</a>
+
+        <div class="nav-links">
+          <a href="../weekly-notes/index.html">Weekly Notes</a>
+          <a href="../history/index.html">League History</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <div class="po-wrap">
+
+        <div class="hero">
+          <div class="card-meta" id="po-asof">Loading…</div>
+          <h1 class="hero-title">Playoff Picture</h1>
+          <p class="hero-sub" id="po-headline"></p>
+        </div>
+
+        <!-- BRACKET -->
+        <section class="card card-soft p-lg">
+          <div class="card-header">
+            <h3 class="card-title">🏆 Projected Bracket</h3>
+            <div class="card-meta" id="po-bracket-meta"></div>
+          </div>
+          <div class="po-bracket" id="po-bracket"></div>
+        </section>
+
+        <div class="po-grid mt-lg">
+
+          <!-- LEFT -->
+          <div class="po-col">
+            <section class="card card-soft p-lg">
+              <div class="card-header">
+                <h3 class="card-title">📝 The Read</h3>
+              </div>
+              <div class="card-body" id="po-summary"></div>
+            </section>
+
+            <section class="card card-soft p-lg">
+              <div class="card-header">
+                <h3 class="card-title">📊 Playoff &amp; Title Odds</h3>
+                <div class="card-meta">Sorted by playoff odds</div>
+              </div>
+              <div class="po-table-wrap">
+                <table class="po-table" id="po-odds"></table>
+              </div>
+            </section>
+          </div>
+
+          <!-- RIGHT -->
+          <aside class="po-col">
+            <section class="card card-soft p-lg">
+              <div class="card-header">
+                <h3 class="card-title">🔢 Projected Seeds</h3>
+              </div>
+              <ol class="po-seeds" id="po-seeds"></ol>
+            </section>
+
+            <section class="card card-soft p-lg" id="po-wk13-card">
+              <div class="card-header">
+                <h3 class="card-title">⏱ Week 13 Win Odds</h3>
+                <div class="card-meta">Live</div>
+              </div>
+              <div id="po-wk13"></div>
+            </section>
+
+            <section class="card card-soft p-lg">
+              <div class="card-header">
+                <h3 class="card-title">👀 Week 14 Games That Decide It</h3>
+              </div>
+              <div id="po-watch"></div>
+            </section>
+          </aside>
+        </div>
+
+        <p class="text-muted po-method mt-lg" id="po-method"></p>
+      </div>
+    </main>
+
+    <footer class="footer">
+      © 12 Angry Men League
+    </footer>
+  </div>
+</body>
+</html>
