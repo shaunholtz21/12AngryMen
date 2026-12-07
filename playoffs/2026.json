@@ -1,0 +1,472 @@
+{
+  "season": 2026,
+  "asOf": "Week 13 (in progress, Monday Dec 7)",
+  "simulations": 100000,
+  "projectedSeeds": [
+    {
+      "seed": 1,
+      "team": "Team Greenwell",
+      "how": "West champ",
+      "odds": 0.937
+    },
+    {
+      "seed": 2,
+      "team": "FTP",
+      "how": "East champ",
+      "odds": 1.0
+    },
+    {
+      "seed": 3,
+      "team": "Team Hankson",
+      "how": "West runner-up",
+      "odds": 0.937
+    },
+    {
+      "seed": 4,
+      "team": "HuPhers",
+      "how": "East runner-up",
+      "odds": 0.756
+    },
+    {
+      "seed": 5,
+      "team": "Hooligans",
+      "how": "Wildcard",
+      "odds": 1.0
+    },
+    {
+      "seed": 6,
+      "team": "The Max",
+      "how": "Wildcard",
+      "odds": 0.409
+    }
+  ],
+  "bracketOdds": 0.344,
+  "bracket": {
+    "round1": [
+      {
+        "home": "HuPhers",
+        "away": "Hooligans",
+        "winner": "Hooligans",
+        "winProb": 0.54
+      },
+      {
+        "home": "Team Hankson",
+        "away": "The Max",
+        "winner": "Team Hankson",
+        "winProb": 0.91
+      }
+    ],
+    "semis": [
+      {
+        "home": "Team Greenwell",
+        "away": "Hooligans",
+        "winner": "Team Greenwell",
+        "winProb": 0.61
+      },
+      {
+        "home": "FTP",
+        "away": "Team Hankson",
+        "winner": "Team Hankson",
+        "winProb": 0.79
+      }
+    ],
+    "final": {
+      "home": "Team Greenwell",
+      "away": "Team Hankson",
+      "winner": "Team Hankson",
+      "winProb": 0.54
+    }
+  },
+  "week13": [
+    {
+      "teams": [
+        {
+          "name": "The Prison Wallets",
+          "score": 70.66,
+          "proj": 75.4,
+          "left": 1,
+          "winProb": 0.0
+        },
+        {
+          "name": "The Max",
+          "score": 92.18,
+          "proj": 118.2,
+          "left": 2,
+          "winProb": 1.0
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "name": "Dirty Beers",
+          "score": 123.8,
+          "proj": 144.2,
+          "left": 2,
+          "winProb": 1.0
+        },
+        {
+          "name": "Team Spreitzer",
+          "score": 107.62,
+          "proj": 107.6,
+          "left": 0,
+          "winProb": 0.0
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "name": "HuPhers",
+          "score": 107.8,
+          "proj": 107.8,
+          "left": 0,
+          "winProb": 0.78
+        },
+        {
+          "name": "FTP",
+          "score": 45.5,
+          "proj": 97.1,
+          "left": 3,
+          "winProb": 0.22
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "name": "Team Hankson",
+          "score": 93.96,
+          "proj": 102.4,
+          "left": 1,
+          "winProb": 0.22
+        },
+        {
+          "name": "Team Greenwell",
+          "score": 96.16,
+          "proj": 111.0,
+          "left": 1,
+          "winProb": 0.78
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "name": "Team Corbett",
+          "score": 122.82,
+          "proj": 122.8,
+          "left": 0,
+          "winProb": 0.97
+        },
+        {
+          "name": "Shoulda Played The Other Guy",
+          "score": 75.2,
+          "proj": 101.2,
+          "left": 2,
+          "winProb": 0.03
+        }
+      ]
+    },
+    {
+      "teams": [
+        {
+          "name": "Hooligans",
+          "score": 115.22,
+          "proj": 130.2,
+          "left": 1,
+          "winProb": 1.0
+        },
+        {
+          "name": "Team Baune",
+          "score": 105.34,
+          "proj": 105.3,
+          "left": 0,
+          "winProb": 0.0
+        }
+      ]
+    }
+  ],
+  "week14": [
+    {
+      "teams": [
+        "Team Corbett",
+        "The Prison Wallets"
+      ]
+    },
+    {
+      "teams": [
+        "Team Greenwell",
+        "Dirty Beers"
+      ]
+    },
+    {
+      "teams": [
+        "Hooligans",
+        "The Max"
+      ]
+    },
+    {
+      "teams": [
+        "Shoulda Played The Other Guy",
+        "HuPhers"
+      ]
+    },
+    {
+      "teams": [
+        "Team Baune",
+        "Team Spreitzer"
+      ]
+    },
+    {
+      "teams": [
+        "Team Hankson",
+        "FTP"
+      ]
+    }
+  ],
+  "standings": [
+    {
+      "team": "Team Greenwell",
+      "division": "West",
+      "record": "11-1",
+      "divRecord": "8-1",
+      "pf": 1574.92,
+      "last3": 140.6,
+      "playoffOdds": 1.0,
+      "titleOdds": 0.344,
+      "seedOdds": {
+        "1": 0.937,
+        "2": 0.0,
+        "3": 0.063,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "Team Hankson",
+      "division": "West",
+      "record": "10-2",
+      "divRecord": "7-2",
+      "pf": 1539.08,
+      "last3": 148.3,
+      "playoffOdds": 1.0,
+      "titleOdds": 0.401,
+      "seedOdds": {
+        "1": 0.063,
+        "2": 0.0,
+        "3": 0.937,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "FTP",
+      "division": "East",
+      "record": "8-4",
+      "divRecord": "6-3",
+      "pf": 1426.82,
+      "last3": 116.4,
+      "playoffOdds": 1.0,
+      "titleOdds": 0.089,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 1.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "Hooligans",
+      "division": "West",
+      "record": "7-5",
+      "divRecord": "5-4",
+      "pf": 1487.02,
+      "last3": 128.6,
+      "playoffOdds": 1.0,
+      "titleOdds": 0.1,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 1.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "Shoulda Played The Other Guy",
+      "division": "West",
+      "record": "6-6",
+      "divRecord": "3-6",
+      "pf": 1328.88,
+      "last3": 96.6,
+      "playoffOdds": 0.288,
+      "titleOdds": 0.002,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.288
+      }
+    },
+    {
+      "team": "The Prison Wallets",
+      "division": "East",
+      "record": "5-7",
+      "divRecord": "5-4",
+      "pf": 1385.08,
+      "last3": 106.0,
+      "playoffOdds": 0.303,
+      "titleOdds": 0.006,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.081,
+        "5": 0.0,
+        "6": 0.222
+      }
+    },
+    {
+      "team": "HuPhers",
+      "division": "East",
+      "record": "5-7",
+      "divRecord": "5-4",
+      "pf": 1254.06,
+      "last3": 135.5,
+      "playoffOdds": 0.837,
+      "titleOdds": 0.054,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.756,
+        "5": 0.0,
+        "6": 0.081
+      }
+    },
+    {
+      "team": "The Max",
+      "division": "East",
+      "record": "5-7",
+      "divRecord": "4-5",
+      "pf": 1301.22,
+      "last3": 90.2,
+      "playoffOdds": 0.571,
+      "titleOdds": 0.002,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.162,
+        "5": 0.0,
+        "6": 0.409
+      }
+    },
+    {
+      "team": "Team Spreitzer",
+      "division": "East",
+      "record": "4-8",
+      "divRecord": "4-5",
+      "pf": 1262.44,
+      "last3": 96.8,
+      "playoffOdds": 0.0,
+      "titleOdds": 0.0,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "Team Baune",
+      "division": "West",
+      "record": "4-8",
+      "divRecord": "3-6",
+      "pf": 1322.44,
+      "last3": 111.0,
+      "playoffOdds": 0.0,
+      "titleOdds": 0.0,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "Dirty Beers",
+      "division": "East",
+      "record": "4-8",
+      "divRecord": "3-6",
+      "pf": 1199.96,
+      "last3": 109.0,
+      "playoffOdds": 0.0,
+      "titleOdds": 0.0,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    },
+    {
+      "team": "Team Corbett",
+      "division": "West",
+      "record": "3-9",
+      "divRecord": "1-8",
+      "pf": 1327.54,
+      "last3": 113.4,
+      "playoffOdds": 0.0,
+      "titleOdds": 0.0,
+      "seedOdds": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0
+      }
+    }
+  ],
+  "headline": "Hankson over Greenwell. The West runs this bracket.",
+  "summary": [
+    "Four spots are locked. Greenwell, Hankson and Hooligans all came out of the West, which means FTP gets the East crown and a first-round bye at 8-4 while a 7-5 Hooligans team has to play its way in as a wildcard.",
+    "The #1 seed is Greenwell's to lose. He leads Hankson by 2.2 with one player left on each side. A Hankson comeback would tie them at 11-2 overall and 8-2 in the division, sending it to total points, where Greenwell is up about 36.",
+    "The pick: Team Hankson. He has the best three-week average in the league (148.3, capped by a 173 in Week 12) and the steadiest week-to-week scoring of any contender. Greenwell is the only team that can match him, and the model makes it a near coin flip if they meet in the final.",
+    "The bottom of the bracket is where it gets ugly. HuPhers are probably about to beat FTP, which puts them at 6-7 with the best division record of the chasers. The Max likely beats the Prison Wallets, while Shoulda Played needs 48 points from two guys projected for 26. Their 3-6 division record means Shoulda Played loses basically every tie."
+  ],
+  "watch": [
+    {
+      "game": "Shoulda Played vs HuPhers",
+      "why": "Shoulda Played's season on the line. A HuPhers win likely locks the #4 seed."
+    },
+    {
+      "game": "The Max vs Hooligans",
+      "why": "A Max loss opens the #6 door for the Prison Wallets or Shoulda Played."
+    },
+    {
+      "game": "Team Corbett vs The Prison Wallets",
+      "why": "Prison Wallets must win, then hope The Max and Shoulda Played both lose."
+    },
+    {
+      "game": "Team Hankson vs FTP",
+      "why": "If Hankson won Week 13, he takes the #1 seed with a win here and a Greenwell loss to Dirty Beers, or by outscoring Greenwell enough to erase a ~36-point gap."
+    }
+  ],
+  "method": "100,000 simulated finishes. Each team's scoring is modeled from its 2026 weekly scores, weighted 60% toward the last three weeks. Live Week 13 games use current scores plus remaining projections. Tiebreakers: overall record, then division record, then total points."
+}
