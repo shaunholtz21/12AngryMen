@@ -1,0 +1,35 @@
+# Playoff Picture: working notes
+
+**Status (Mon Dec 7, 2026):** Draft on the `playoff-picture` branch. NOT live.
+Go live only after Week 13 is final, by merging this branch into `main`.
+Nothing outside `playoffs/` has been changed.
+
+## Files
+- `index.html`, `playoffs.css`, `playoffs.js`: the page (reads `2026.json`)
+- `2026.json`: all page data, including the written summary and the "games to watch"
+- `tools/build_playoffs.py`: simulation that builds `2026.json` from the league spreadsheet
+  - `python3 tools/build_playoffs.py "FF - 12 Angry Men 2026.xlsx" out.json [recent|season0|season1|season2]`
+  - `recent` = 60% last 3 weeks / 40% season (what the page uses now)
+  - `seasonN` = full-season average with each team's N lowest weeks dropped (bye-week adjustment)
+  - Week 13 live scores are hardcoded in `LIVE`; once Week 13 is final, they come from the spreadsheet instead
+  - `summary`, `headline`, `watch`, `method` are written by hand into the JSON after a run
+
+## League rules used
+- Seeds 1-2: division winners. Seeds 3-4: division runners-up. Seeds 5-6: wildcards (next best overall records).
+- Tiebreakers for everything: overall record, then division record, then total points.
+- West: Greenwell, Hankson, Hooligans, Shoulda Played, Baune, Corbett. East: FTP, HuPhers, The Max, Prison Wallets, Spreitzer, Dirty Beers.
+- Bracket: #1 and #2 byes (Wk 15); #4 v #5 and #3 v #6; semis Wk 16; Angry Bowl Wk 17.
+
+## Where the forecast stands (live Week 13, 100k sims)
+| Model | Projected champ | Title odds (top 4) |
+|---|---|---|
+| Recent form (on page) | Hankson over Greenwell | Hankson 40, Greenwell 34, Hooligans 10, FTP 9 |
+| Full season, all weeks | Greenwell over Hankson | Greenwell 38, Hankson 23, FTP 18, Hooligans 15 |
+| Full season, drop 2 low weeks | Greenwell over Hankson | Greenwell 41, Hankson 22, Hooligans 16, FTP 16 |
+
+Projected field is the same in every model: Greenwell, FTP, Hankson, HuPhers, Hooligans, plus #6 = The Max (recent form) or Shoulda Played (full season).
+
+## To do
+- [ ] After Week 13 is final: update the spreadsheet, rerun, rewrite the summary, merge to `main`
+- [ ] Decide which model the page uses
+- [ ] Optional later: link from the home page or nav; voting section
