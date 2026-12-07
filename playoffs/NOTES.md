@@ -29,7 +29,13 @@ Nothing outside `playoffs/` has been changed.
 
 Projected field is the same in every model: Greenwell, FTP, Hankson, HuPhers, Hooligans, plus #6 = The Max (recent form) or Shoulda Played (full season).
 
+## Go-live plan (decided Dec 7)
+- Wait until Week 13 is final and all Week 13 scores are in the spreadsheet.
+- Model: **full season, every week counted** (`season0`). No bye-week adjustment, no recent-form weighting.
+  Predictions are based on actual scores only, not guesses.
+- No live/projected scores: Week 13 uses final results; only Week 14 and the playoffs are simulated.
+- Update the `method` text on the page to match.
+
 ## To do
-- [ ] After Week 13 is final: update the spreadsheet, rerun, rewrite the summary, merge to `main`
-- [ ] Decide which model the page uses
+- [ ] After Week 13 is final: update the spreadsheet, rerun with `season0`, rewrite the summary, merge to `main`
 - [ ] Optional later: link from the home page or nav; voting section
