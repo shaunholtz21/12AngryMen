@@ -697,3 +697,11 @@ body.lms-page .shell {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+
+/* Phone: keep the top menu on one line (Home + 3 links) */
+@media (max-width: 480px) {
+  .nav { padding: 0.75rem 0.9rem; gap: 0.75rem; }
+  .nav-title-main { font-size: 0.85rem; }
+  .nav-links { gap: 0.8rem; }
+  .nav-links a { font-size: 0.68rem; letter-spacing: 0.06em; white-space: nowrap; }
+}
