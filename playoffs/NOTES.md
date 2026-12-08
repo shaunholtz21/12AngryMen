@@ -37,5 +37,6 @@ Projected field is the same in every model: Greenwell, FTP, Hankson, HuPhers, Ho
 - Update the `method` text on the page to match.
 
 ## To do
-- [ ] After Week 13 is final: update the spreadsheet, rerun with `season0`, rewrite the summary, merge to `main`
+- [x] Week 13 final (Dec 8): spreadsheet updated (HuPhers Wk13 typo fixed to 107.8), rerun with `season0`, summary rewritten
+- [ ] Merge to `main` to go live
 - [ ] Optional later: link from the home page or nav; voting section

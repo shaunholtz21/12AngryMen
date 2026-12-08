@@ -2,7 +2,8 @@
 .po-wrap { max-width: 1120px; margin: 0 auto; padding: 1.75rem 1.25rem 3rem; }
 .po-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 1.5rem; }
 .po-col { display: flex; flex-direction: column; gap: 1.5rem; }
-@media (max-width: 880px) { .po-grid { grid-template-columns: 1fr; } }
+@media (max-width: 880px) { .po-grid { grid-template-columns: minmax(0, 1fr); } }
+.po-col { min-width: 0; }
 
 .hero .card-meta { margin-bottom: 0.35rem; color: var(--accent); }
 
@@ -24,7 +25,7 @@
 .po-champ .po-champ-name { font-size: 1.1rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #d4af37; }
 .po-champ .po-champ-sub { font-size: 0.75rem; color: var(--muted); }
 @media (max-width: 880px) {
-  .po-bracket { grid-template-columns: 1fr; }
+  .po-bracket { grid-template-columns: minmax(0, 1fr); }
   .po-round { gap: 0.6rem; }
 }
 
@@ -42,8 +43,8 @@
 /* Odds table */
 .po-table-wrap { overflow-x: auto; margin-top: 0.5rem; }
 .po-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-.po-table th { text-align: left; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
-.po-table td { padding: 0.45rem 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.04); white-space: nowrap; }
+.po-table th { text-align: left; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); font-weight: 600; padding: 0.4rem 0.4rem; border-bottom: 1px solid var(--border-subtle); white-space: nowrap; }
+.po-table td { padding: 0.45rem 0.4rem; border-bottom: 1px solid rgba(255,255,255,0.04); white-space: nowrap; }
 .po-table td.num, .po-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
 .po-table tr.po-cut td { border-top: 2px dashed var(--accent); }
 .po-bar { display: inline-block; height: 6px; border-radius: 3px; background: var(--accent); vertical-align: middle; margin-right: 0.4rem; opacity: 0.85; }
