@@ -78,3 +78,11 @@
 .po-watch-tile p { font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
 @media (max-width: 980px) { .po-watch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .po-watch-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Rules sidebar */
+.po-rules h4 { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent); margin: 0.9rem 0 0.35rem; }
+.po-rules h4:first-of-type { margin-top: 0.5rem; }
+.po-rules ul, .po-rules ol { padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.84rem; }
+.po-rules li::marker { color: var(--muted); }
+.po-rules b { font-weight: 700; }
+.po-rules-note { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.35rem; }
