@@ -69,19 +69,13 @@ document.addEventListener("DOMContentLoaded", async () => {
   }).join("");
   $("po-odds").innerHTML = `<thead><tr><th>Team</th><th>Div</th><th class="num">W-L</th><th class="num">Div W-L</th><th class="num">Avg</th><th class="num">Playoffs</th><th class="num">Title</th></tr></thead><tbody>${rows}</tbody>`;
 
-  // ---------- Week 13 ----------
-  if (d.week13 && d.week13.length) {
-    $("po-wk13").innerHTML = d.week13.map(g => {
-      const row = t => `<div class="po-live-row ${t.winner ? "lead" : ""}">
-        <span class="po-nm">${esc(t.name)}</span><span class="po-score">${Number(t.score).toFixed(2)}</span><span class="po-pct">${t.winner ? "W" : "L"}</span></div>`;
-      return `<div class="po-live">${row(g.teams[0])}${row(g.teams[1])}</div>`;
-    }).join("");
-  } else {
-    $("po-wk13-card").remove();
-  }
-
   // ---------- Watch list ----------
-  $("po-watch").innerHTML = (d.watch || []).map(w => `<div class="po-watch-item"><strong>${esc(w.game)}</strong><span>${esc(w.why)}</span></div>`).join("");
+  $("po-watch").innerHTML = (d.watch || []).map(w => `
+    <div class="po-watch-tile">
+      ${w.stakes ? `<div class="po-stakes">${esc(w.stakes)}</div>` : ""}
+      <div class="po-watch-game">${esc(w.game)}</div>
+      <p>${esc(w.why)}</p>
+    </div>`).join("");
 
   $("po-method").textContent = d.method || "";
   if (d.oddsNote) $("po-odds-meta").textContent = d.oddsNote;

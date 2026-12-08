@@ -442,19 +442,23 @@
   "watch": [
     {
       "game": "Shoulda Played vs HuPhers",
-      "why": "Win and in for Shoulda Played (#6). If HuPhers win, they lock the #4 seed."
+      "why": "Win and in for Shoulda Played (#6). If HuPhers win, they lock the #4 seed.",
+      "stakes": "Last playoff spot"
     },
     {
       "game": "The Max vs Hooligans",
-      "why": "A Max win clinches a spot: #4 if HuPhers lose, #6 if they win. A loss leaves them needing help."
+      "why": "A Max win clinches a spot: #4 if HuPhers lose, #6 if they win. A loss leaves them needing help.",
+      "stakes": "#4 / #6 seeds"
     },
     {
       "game": "Team Corbett vs The Prison Wallets",
-      "why": "Prison Wallets need a win, a HuPhers win and a Max loss to steal #6."
+      "why": "Prison Wallets need a win, a HuPhers win and a Max loss to steal #6.",
+      "stakes": "#6 seed long shot"
     },
     {
-      "game": "Team Hankson vs FTP / Team Greenwell vs Dirty Beers",
-      "why": "The #1 seed. Greenwell keeps it unless Hankson wins and Greenwell loses, or Hankson outscores him by 30.35+."
+      "game": "Hankson vs FTP \u00b7 Greenwell vs Dirty Beers",
+      "why": "The #1 seed. Greenwell keeps it unless Hankson wins and Greenwell loses, or Hankson outscores him by 30.35+.",
+      "stakes": "#1 seed and the bye"
     }
   ],
   "method": "100,000 simulated finishes of Week 14 and the playoffs. Each team's scoring is modeled from every 2026 week (1-13), weighted equally, with no bye-week adjustments. Weeks 1-13 are final results. Tiebreakers: overall record, then division record, then total points."
