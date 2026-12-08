@@ -67,3 +67,14 @@
 .po-watch-item span { font-size: 0.8rem; color: var(--muted); }
 
 .po-method { font-size: 0.75rem; max-width: 46rem; }
+
+/* Week 14 feature */
+.po-feature { border: 1px solid var(--accent); background: radial-gradient(circle at top left, rgba(229,57,53,0.22), #151822 45%, #050608 100%); box-shadow: 0 0 0 1px rgba(229,57,53,0.25), 0 10px 30px rgba(229,57,53,0.12); }
+.po-feature .card-title { font-size: 1.15rem; font-weight: 800; letter-spacing: 0.02em; }
+.po-watch-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; margin-top: 0.9rem; }
+.po-watch-tile { border: 1px solid rgba(229,57,53,0.35); border-radius: 0.8rem; background: rgba(5,6,8,0.55); padding: 0.85rem 0.9rem; display: flex; flex-direction: column; gap: 0.35rem; }
+.po-stakes { align-self: flex-start; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: #fff; background: var(--accent); border-radius: 999px; padding: 0.15rem 0.6rem; }
+.po-watch-game { font-size: 1rem; font-weight: 800; line-height: 1.3; }
+.po-watch-tile p { font-size: 0.82rem; color: var(--muted); line-height: 1.45; }
+@media (max-width: 980px) { .po-watch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .po-watch-grid { grid-template-columns: minmax(0, 1fr); } }
