@@ -11,7 +11,7 @@
     },
     {
       "seed": 2,
-      "team": "FTP",
+      "team": "Many People Are Saying",
       "how": "East champ",
       "odds": 1.0
     },
@@ -64,7 +64,7 @@
         "winProb": 0.56
       },
       {
-        "home": "FTP",
+        "home": "Many People Are Saying",
         "away": "Team Hankson",
         "winner": "Team Hankson",
         "winProb": 0.64
@@ -114,7 +114,7 @@
           "winner": true
         },
         {
-          "name": "FTP",
+          "name": "Many People Are Saying",
           "score": 75.12,
           "winner": false
         }
@@ -197,7 +197,7 @@
     {
       "teams": [
         "Team Hankson",
-        "FTP"
+        "Many People Are Saying"
       ]
     }
   ],
@@ -260,7 +260,7 @@
       "avg": 123.7
     },
     {
-      "team": "FTP",
+      "team": "Many People Are Saying",
       "division": "East",
       "record": "8-5",
       "divRecord": "6-4",
@@ -434,10 +434,10 @@
   "oddsNote": "Records thru Week 13",
   "headline": "Greenwell over Hankson in the Angry Bowl. The West runs this bracket.",
   "summary": [
-    "Four teams are in. Greenwell, Hankson and Hooligans all came out of the West, so FTP takes the East crown and a first-round bye at 8-5, while an 8-5 Hooligans team has to play its way in as a wildcard.",
-    "Hankson beat Greenwell 106.96 to 101.46 in Week 13, and now they're dead even: 11-2 overall, 8-2 in the division. Week 14 is all East-vs-West, so division records are frozen and the #1 seed comes down to total points, where Greenwell leads by 30.34. Hankson takes the bye if he beats FTP while Greenwell loses to Dirty Beers, or if he outscores Greenwell by 30.35 or more.",
+    "Four teams are in. Greenwell, Hankson and Hooligans all came out of the West, so Many People Are Saying takes the East crown and a first-round bye at 8-5, while an 8-5 Hooligans team has to play its way in as a wildcard.",
+    "Hankson beat Greenwell 106.96 to 101.46 in Week 13, and now they're dead even: 11-2 overall, 8-2 in the division. Week 14 is all East-vs-West, so division records are frozen and the #1 seed comes down to total points, where Greenwell leads by 30.34. Hankson takes the bye if he beats Many People Are Saying while Greenwell loses to Dirty Beers, or if he outscores Greenwell by 30.35 or more.",
     "The pick: Team Greenwell. He has the higher ceiling (a league-best 186.68 in Week 10) and has posted the week's top score four times. Hankson is the steadier of the two and hasn't scored below 104 all year, so a Greenwell vs Hankson Angry Bowl is close to a coin flip (53/47 Greenwell). Hooligans are the real third contender: by all-play record they're right behind the top two.",
-    "FTP holds the #2 seed, but the bye is doing a lot of the work. They've faced the fewest points in the league and just put up 75. Down the bracket, HuPhers are the luckiest team in the league: last in all-play record, but one win from the #4 seed. Corbett is the opposite: about a .500 team by scoring, but they've faced a league-high 1,650 points and finish 4-9."
+    "Many People Are Saying holds the #2 seed, but the bye is doing a lot of the work. They've faced the fewest points in the league and just put up 75. Down the bracket, HuPhers are the luckiest team in the league: last in all-play record, but one win from the #4 seed. Corbett is the opposite: about a .500 team by scoring, but they've faced a league-high 1,650 points and finish 4-9."
   ],
   "watch": [
     {
@@ -456,7 +456,7 @@
       "stakes": "#6 seed long shot"
     },
     {
-      "game": "Hankson vs FTP \u00b7 Greenwell vs Dirty Beers",
+      "game": "Hankson vs MPAS \u00b7 Greenwell vs Dirty Beers",
       "why": "The #1 seed. Greenwell keeps it unless Hankson wins and Greenwell loses, or Hankson outscores him by 30.35+.",
       "stakes": "#1 seed and the bye"
     }
