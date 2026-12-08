@@ -3,17 +3,23 @@ import openpyxl,random,statistics as st,collections,sys,json,math
 random.seed(12)
 xlsx,out=sys.argv[1],sys.argv[2]
 MODE=sys.argv[3] if len(sys.argv)>3 else 'recent'
+FIX=dict(a.split('=') for a in sys.argv[4:])  # e.g. huphers:13=107.8
 wb=openpyxl.load_workbook(xlsx,data_only=True)
 norm=lambda s:s.strip().lower()
 S={}
 for r in wb['Stats'].iter_rows(min_row=3,max_row=14,values_only=True):
-    S[norm(r[0])]=(r[0].strip(),[x for x in r[1:13] if x])
+    S[norm(r[0])]=(r[0].strip(),list(r[1:15]))
+for k,v in FIX.items():
+    t,w=k.split(':'); S[t][1][int(w)-1]=float(v)
+for t in S: S[t]=(S[t][0],[x for x in S[t][1] if x])
 games=[];future=[];wk=None
 for r in wb['Matchups'].iter_rows(values_only=True):
     if r[0] and str(r[0]).startswith('Week'): wk=int(r[0].split()[1])
     if r[2] and r[4]:
-        g=(wk,norm(r[2]),r[1],norm(r[4]),r[5])
-        (future if wk>=13 else games).append(g)
+        a,b=norm(r[2]),norm(r[4])
+        sa=S[a][1][wk-1] if wk<=len(S[a][1]) else 0; sb=S[b][1][wk-1] if wk<=len(S[b][1]) else 0
+        g=(wk,a,sa,b,sb)
+        (games if (sa and sb) else future).append(g)
 EAST=['the prison wallets','dirty beers','the max','huphers','team spreitzer','ftp']
 WEST=['team hankson','team corbett','team greenwell','hooligans','shoulda played the other guy','team baune']
 div={t:'East' for t in EAST}|{t:'West' for t in WEST}
@@ -33,9 +39,6 @@ LIVE={'the prison wallets':(70.66,75.4,1),'the max':(92.18,118.2,2),'dirty beers
 'huphers':(107.8,107.8,0),'ftp':(45.5,97.1,3),'team hankson':(93.96,102.4,1),'team greenwell':(96.16,111.0,1),
 'team corbett':(122.82,122.8,0),'shoulda played the other guy':(75.2,101.2,2),'hooligans':(115.22,130.2,1),'team baune':(105.34,105.3,0)}
 def score(t,wk):
-    if wk==13:
-        cur,proj,n=LIVE[t]
-        return cur+max(0,random.gauss(proj-cur,8*n**0.5)) if n else cur
     return random.gauss(mu[t],sd[t])
 def seed(Wc,PFc,DWc):
     key=lambda t:(-Wc[t],-DWc[t],-PFc[t])
