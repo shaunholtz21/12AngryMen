@@ -1,465 +1,265 @@
 {
   "season": 2026,
-  "asOf": "After Week 13 (final)",
-  "simulations": 100000,
-  "projectedSeeds": [
+  "asOf": "Playoffs \u00b7 Week 15: Round 1",
+  "headline": "Hankson grabbed the bye on the final Sunday. Now he's the team to beat.",
+  "simulations": 200000,
+  "seeds": [
     {
       "seed": 1,
-      "team": "Team Greenwell",
+      "team": "Team Hankson",
       "how": "West champ",
-      "odds": 0.746
+      "division": "West",
+      "record": "12-2",
+      "divRecord": "8-2",
+      "pf": 1812.14,
+      "avg": 129.4,
+      "low": 104.1,
+      "high": 173.22
     },
     {
       "seed": 2,
       "team": "Many People Are Saying",
       "how": "East champ",
-      "odds": 1.0
+      "division": "East",
+      "record": "8-6",
+      "divRecord": "6-4",
+      "pf": 1645.02,
+      "avg": 117.5,
+      "low": 75.12,
+      "high": 150.44
     },
     {
       "seed": 3,
-      "team": "Team Hankson",
+      "team": "Team Greenwell",
       "how": "West runner-up",
-      "odds": 0.746
+      "division": "West",
+      "record": "11-3",
+      "divRecord": "8-2",
+      "pf": 1772.26,
+      "avg": 126.6,
+      "low": 95.88,
+      "high": 186.68
     },
     {
       "seed": 4,
       "team": "HuPhers",
       "how": "East runner-up",
-      "odds": 0.817
+      "division": "East",
+      "record": "7-7",
+      "divRecord": "6-4",
+      "pf": 1463.98,
+      "avg": 104.6,
+      "low": 71.94,
+      "high": 143.02
     },
     {
       "seed": 5,
       "team": "Hooligans",
       "how": "Wildcard",
-      "odds": 1.0
+      "division": "West",
+      "record": "9-5",
+      "divRecord": "6-4",
+      "pf": 1744.8,
+      "avg": 124.6,
+      "low": 89.66,
+      "high": 171.76
     },
     {
       "seed": 6,
-      "team": "Shoulda Played The Other Guy",
+      "team": "The Prison Wallets",
       "how": "Wildcard",
-      "odds": 0.544
+      "division": "East",
+      "record": "6-8",
+      "divRecord": "5-5",
+      "pf": 1594.88,
+      "avg": 113.9,
+      "low": 78.82,
+      "high": 154.42
     }
   ],
-  "bracketOdds": 0.269,
+  "consolation": [
+    {
+      "seed": 7,
+      "team": "The Max",
+      "record": "6-8"
+    },
+    {
+      "seed": 8,
+      "team": "Dirty Beers",
+      "record": "6-8"
+    },
+    {
+      "seed": 9,
+      "team": "Shoulda Played The Other Guy",
+      "record": "6-8"
+    },
+    {
+      "seed": 10,
+      "team": "Team Baune",
+      "record": "5-9"
+    },
+    {
+      "seed": 11,
+      "team": "Team Spreitzer",
+      "record": "4-10"
+    },
+    {
+      "seed": 12,
+      "team": "Team Corbett",
+      "record": "4-10"
+    }
+  ],
+  "round1": [
+    {
+      "label": "#4 vs #5",
+      "game": {
+        "home": "HuPhers",
+        "away": "Hooligans",
+        "winner": "Hooligans",
+        "winProb": 0.73
+      },
+      "h2h": "Week 6: Hooligans 113.40, HuPhers 79.18",
+      "note": "Hooligans have the league's 3rd-best scoring average (124.6) and are hot (136.0 over the last 3). HuPhers got in at 7-7 despite the worst all-play record in the league."
+    },
+    {
+      "label": "#3 vs #6",
+      "game": {
+        "home": "Team Greenwell",
+        "away": "The Prison Wallets",
+        "winner": "Team Greenwell",
+        "winProb": 0.63
+      },
+      "h2h": "Week 4: Greenwell 149.18, Prison Wallets 132.72",
+      "note": "Greenwell has the higher ceiling (186.68), but he's slumping: 110, 101, 96 the last three weeks, and the slide cost him the bye. The Prison Wallets needed three results to break their way in Week 14 and got all three."
+    }
+  ],
+  "byes": [
+    {
+      "seed": 1,
+      "team": "Team Hankson",
+      "note": "Hankson dropped 166.1 on MPAS while Greenwell lost to Dirty Beers. Waits for the #4/#5 winner."
+    },
+    {
+      "seed": 2,
+      "team": "Many People Are Saying",
+      "note": "East champs at 8-6. Wait for the #3/#6 winner."
+    }
+  ],
   "bracket": {
     "round1": [
       {
         "home": "HuPhers",
         "away": "Hooligans",
         "winner": "Hooligans",
-        "winProb": 0.71
+        "winProb": 0.73
       },
       {
-        "home": "Team Hankson",
-        "away": "Shoulda Played The Other Guy",
-        "winner": "Team Hankson",
-        "winProb": 0.71
+        "home": "Team Greenwell",
+        "away": "The Prison Wallets",
+        "winner": "Team Greenwell",
+        "winProb": 0.63
       }
     ],
     "semis": [
       {
-        "home": "Team Greenwell",
+        "home": "Team Hankson",
         "away": "Hooligans",
-        "winner": "Team Greenwell",
+        "winner": "Team Hankson",
         "winProb": 0.56
       },
       {
         "home": "Many People Are Saying",
-        "away": "Team Hankson",
-        "winner": "Team Hankson",
-        "winProb": 0.64
+        "away": "Team Greenwell",
+        "winner": "Team Greenwell",
+        "winProb": 0.6
       }
     ],
     "final": {
-      "home": "Team Greenwell",
-      "away": "Team Hankson",
-      "winner": "Team Greenwell",
+      "home": "Team Hankson",
+      "away": "Team Greenwell",
+      "winner": "Team Hankson",
       "winProb": 0.53
     }
   },
-  "week13": [
-    {
-      "teams": [
-        {
-          "name": "The Prison Wallets",
-          "score": 83.66,
-          "winner": false
-        },
-        {
-          "name": "The Max",
-          "score": 122.68,
-          "winner": true
-        }
-      ]
-    },
-    {
-      "teams": [
-        {
-          "name": "Dirty Beers",
-          "score": 144.7,
-          "winner": true
-        },
-        {
-          "name": "Team Spreitzer",
-          "score": 107.62,
-          "winner": false
-        }
-      ]
-    },
-    {
-      "teams": [
-        {
-          "name": "HuPhers",
-          "score": 107.8,
-          "winner": true
-        },
-        {
-          "name": "Many People Are Saying",
-          "score": 75.12,
-          "winner": false
-        }
-      ]
-    },
-    {
-      "teams": [
-        {
-          "name": "Team Hankson",
-          "score": 106.96,
-          "winner": true
-        },
-        {
-          "name": "Team Greenwell",
-          "score": 101.46,
-          "winner": false
-        }
-      ]
-    },
-    {
-      "teams": [
-        {
-          "name": "Team Corbett",
-          "score": 122.82,
-          "winner": true
-        },
-        {
-          "name": "Shoulda Played The Other Guy",
-          "score": 83.68,
-          "winner": false
-        }
-      ]
-    },
-    {
-      "teams": [
-        {
-          "name": "Hooligans",
-          "score": 120.82,
-          "winner": true
-        },
-        {
-          "name": "Team Baune",
-          "score": 105.34,
-          "winner": false
-        }
-      ]
-    }
-  ],
-  "week14": [
-    {
-      "teams": [
-        "Team Corbett",
-        "The Prison Wallets"
-      ]
-    },
-    {
-      "teams": [
-        "Team Greenwell",
-        "Dirty Beers"
-      ]
-    },
-    {
-      "teams": [
-        "Hooligans",
-        "The Max"
-      ]
-    },
-    {
-      "teams": [
-        "Shoulda Played The Other Guy",
-        "HuPhers"
-      ]
-    },
-    {
-      "teams": [
-        "Team Baune",
-        "Team Spreitzer"
-      ]
-    },
-    {
-      "teams": [
-        "Team Hankson",
-        "Many People Are Saying"
-      ]
-    }
-  ],
-  "standings": [
-    {
-      "team": "Team Greenwell",
-      "division": "West",
-      "record": "11-2",
-      "divRecord": "8-2",
-      "pf": 1676.38,
-      "last3": 112.2,
-      "playoffOdds": 1.0,
-      "titleOdds": 0.336,
-      "seedOdds": {
-        "1": 0.746,
-        "2": 0.0,
-        "3": 0.254,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 129.0
-    },
+  "odds": [
     {
       "team": "Team Hankson",
-      "division": "West",
-      "record": "11-2",
-      "divRecord": "8-2",
-      "pf": 1646.04,
-      "last3": 138.9,
-      "playoffOdds": 1.0,
-      "titleOdds": 0.259,
-      "seedOdds": {
-        "1": 0.254,
-        "2": 0.0,
-        "3": 0.746,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 126.6
-    },
-    {
-      "team": "Hooligans",
-      "division": "West",
-      "record": "8-5",
-      "divRecord": "6-4",
-      "pf": 1607.84,
-      "last3": 120.2,
-      "playoffOdds": 1.0,
-      "titleOdds": 0.171,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 1.0,
-        "6": 0.0
-      },
-      "avg": 123.7
+      "seed": 1,
+      "semis": 1.0,
+      "final": 0.618,
+      "title": 0.374
     },
     {
       "team": "Many People Are Saying",
-      "division": "East",
-      "record": "8-5",
-      "divRecord": "6-4",
-      "pf": 1501.94,
-      "last3": 107.6,
-      "playoffOdds": 1.0,
-      "titleOdds": 0.166,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 1.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 115.5
+      "seed": 2,
+      "semis": 1.0,
+      "final": 0.451,
+      "title": 0.177
+    },
+    {
+      "team": "Team Greenwell",
+      "seed": 3,
+      "semis": 0.63,
+      "final": 0.381,
+      "title": 0.192
     },
     {
       "team": "HuPhers",
-      "division": "East",
-      "record": "6-7",
-      "divRecord": "6-4",
-      "pf": 1361.86,
-      "last3": 123.7,
-      "playoffOdds": 0.817,
-      "titleOdds": 0.02,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.817,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 104.8
+      "seed": 4,
+      "semis": 0.27,
+      "final": 0.062,
+      "title": 0.02
     },
     {
-      "team": "The Max",
-      "division": "East",
-      "record": "6-7",
-      "divRecord": "5-5",
-      "pf": 1423.9,
-      "last3": 105.9,
-      "playoffOdds": 0.486,
-      "titleOdds": 0.019,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.183,
-        "5": 0.0,
-        "6": 0.303
-      },
-      "avg": 109.5
-    },
-    {
-      "team": "Shoulda Played The Other Guy",
-      "division": "West",
-      "record": "6-7",
-      "divRecord": "3-7",
-      "pf": 1412.56,
-      "last3": 96.4,
-      "playoffOdds": 0.544,
-      "titleOdds": 0.021,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.544
-      },
-      "avg": 108.7
+      "team": "Hooligans",
+      "seed": 5,
+      "semis": 0.73,
+      "final": 0.321,
+      "title": 0.176
     },
     {
       "team": "The Prison Wallets",
-      "division": "East",
-      "record": "5-8",
-      "divRecord": "5-5",
-      "pf": 1468.74,
-      "last3": 107.6,
-      "playoffOdds": 0.153,
-      "titleOdds": 0.009,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.153
-      },
-      "avg": 113.0
-    },
-    {
-      "team": "Dirty Beers",
-      "division": "East",
-      "record": "5-8",
-      "divRecord": "4-6",
-      "pf": 1344.66,
-      "last3": 136.5,
-      "playoffOdds": 0.0,
-      "titleOdds": 0.0,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 103.4
-    },
-    {
-      "team": "Team Spreitzer",
-      "division": "East",
-      "record": "4-9",
-      "divRecord": "4-6",
-      "pf": 1370.06,
-      "last3": 93.1,
-      "playoffOdds": 0.0,
-      "titleOdds": 0.0,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 105.4
-    },
-    {
-      "team": "Team Baune",
-      "division": "West",
-      "record": "4-9",
-      "divRecord": "3-7",
-      "pf": 1427.78,
-      "last3": 102.9,
-      "playoffOdds": 0.0,
-      "titleOdds": 0.0,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 109.8
-    },
-    {
-      "team": "Team Corbett",
-      "division": "West",
-      "record": "4-9",
-      "divRecord": "2-8",
-      "pf": 1450.36,
-      "last3": 113.6,
-      "playoffOdds": 0.0,
-      "titleOdds": 0.0,
-      "seedOdds": {
-        "1": 0.0,
-        "2": 0.0,
-        "3": 0.0,
-        "4": 0.0,
-        "5": 0.0,
-        "6": 0.0
-      },
-      "avg": 111.6
+      "seed": 6,
+      "semis": 0.37,
+      "final": 0.168,
+      "title": 0.061
     }
   ],
-  "oddsNote": "Records thru Week 13",
-  "headline": "Greenwell over Hankson in the Angry Bowl. The West runs this bracket.",
   "summary": [
-    "Four teams are in. Greenwell, Hankson and Hooligans all came out of the West, so Many People Are Saying takes the East crown and a first-round bye at 8-5, while an 8-5 Hooligans team has to play its way in as a wildcard.",
-    "Hankson beat Greenwell 106.96 to 101.46 in Week 13, and now they're dead even: 11-2 overall, 8-2 in the division. Week 14 is all East-vs-West, so division records are frozen and the #1 seed comes down to total points, where Greenwell leads by 30.34. Hankson takes the bye if he beats Many People Are Saying while Greenwell loses to Dirty Beers, or if he outscores Greenwell by 30.35 or more.",
-    "The pick: Team Greenwell. He has the higher ceiling (a league-best 186.68 in Week 10) and has posted the week's top score four times. Hankson is the steadier of the two and hasn't scored below 104 all year, so a Greenwell vs Hankson Angry Bowl is close to a coin flip (53/47 Greenwell). Hooligans are the real third contender: by all-play record they're right behind the top two.",
-    "Many People Are Saying holds the #2 seed, but the bye is doing a lot of the work. They've faced the fewest points in the league and just put up 75. Down the bracket, HuPhers are the luckiest team in the league: last in all-play record, but one win from the #4 seed. Corbett is the opposite: about a .500 team by scoring, but they've faced a league-high 1,650 points and finish 4-9."
+    "Last Sunday rewrote the top of the bracket. Hankson put up 166.1 to beat Many People Are Saying, Greenwell lost to Dirty Beers, and the two West heavyweights traded places: Hankson is the #1 seed with a bye at 12-2, while Greenwell, at 11-3, has to play in Round 1.",
+    "The pick: Team Hankson, 37% to win it all. He's the steadiest team in the league (he hasn't scored below 104 all season), he's scoring 148.8 over the last three weeks, and the bye means he needs two wins instead of three.",
+    "Greenwell is still the second-best team on paper (126.6 per week), but his last three weeks went 110, 101, 96. If he gets past the Prison Wallets, a semifinal against Many People Are Saying and a rematch with Hankson in the Angry Bowl is the most likely path. Hooligans are the dangerous wildcard: their 124.6 average is third in the league, and they're 73% favorites against HuPhers.",
+    "The long shots: the Prison Wallets (6%) needed every Week 14 result to break their way and got them all. HuPhers (2%) are the lowest-scoring playoff team in the field, at 104.6 a week."
   ],
-  "watch": [
-    {
-      "game": "Shoulda Played vs HuPhers",
-      "why": "Win and in for Shoulda Played (#6). If HuPhers win, they lock the #4 seed.",
-      "stakes": "Last playoff spot"
-    },
-    {
-      "game": "The Max vs Hooligans",
-      "why": "A Max win clinches a spot: #4 if HuPhers lose, #6 if they win. A loss leaves them needing help.",
-      "stakes": "#4 / #6 seeds"
-    },
-    {
-      "game": "Team Corbett vs The Prison Wallets",
-      "why": "Prison Wallets need a win, a HuPhers win and a Max loss to steal #6.",
-      "stakes": "#6 seed long shot"
-    },
-    {
-      "game": "Hankson vs MPAS \u00b7 Greenwell vs Dirty Beers",
-      "why": "The #1 seed. Greenwell keeps it unless Hankson wins and Greenwell loses, or Hankson outscores him by 30.35+.",
-      "stakes": "#1 seed and the bye"
-    }
-  ],
-  "method": "100,000 simulated finishes of Week 14 and the playoffs. Each team's scoring is modeled from every 2026 week (1-13), weighted equally, with no bye-week adjustments. Weeks 1-13 are final results. Tiebreakers: overall record, then division record, then total points."
+  "lastWeek": {
+    "title": "How last week's Playoff Picture did",
+    "items": [
+      {
+        "call": "HuPhers lock the #4 seed with a win over Shoulda Played",
+        "result": "HuPhers won 102.12 to 75.36",
+        "hit": true
+      },
+      {
+        "call": "Prison Wallets need a win, a HuPhers win and a Max loss to steal #6 (15%)",
+        "result": "All three happened. The long shot hit.",
+        "hit": true
+      },
+      {
+        "call": "Greenwell keeps the #1 seed",
+        "result": "Missed. Greenwell lost to Dirty Beers while Hankson won, flipping #1 and #3.",
+        "hit": false
+      },
+      {
+        "call": "Shoulda Played: win and in (54%)",
+        "result": "Lost 102.12 to 75.36 and finished 9th.",
+        "hit": false
+      },
+      {
+        "call": "Projected seeds",
+        "result": "3 of 6 exactly right (#2, #4, #5). All 5 teams we gave 80%+ made it.",
+        "hit": true
+      }
+    ]
+  },
+  "method": "200,000 simulated playoffs. Each team's weekly score is modeled from all 14 regular-season weeks, weighted equally, with no bye-week adjustments. Win odds compare the two teams' scoring averages and week-to-week swings."
 }
