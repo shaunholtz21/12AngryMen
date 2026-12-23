@@ -1,8 +1,7 @@
 # Playoff Picture: working notes
 
-**Status (Mon Dec 7, 2026):** Draft on the `playoff-picture` branch. NOT live.
-Go live only after Week 13 is final, by merging this branch into `main`.
-Nothing outside `playoffs/` has been changed.
+**Status (Dec 15, 2026):** Live since Dec 8 (Playoffs link in the top menu).
+Playoff edition (Week 15, Round 1) built on branch `playoffs-week15`.
 
 ## Files
 - `index.html`, `playoffs.css`, `playoffs.js`: the page (reads `2026.json`)
@@ -40,3 +39,10 @@ Projected field is the same in every model: Greenwell, FTP, Hankson, HuPhers, Ho
 - [x] Week 13 final (Dec 8): spreadsheet updated (HuPhers Wk13 typo fixed to 107.8), rerun with `season0`, summary rewritten
 - [ ] Merge to `main` to go live
 - [ ] Optional later: link from the home page or nav; voting section
+
+## Playoff edition (from Week 15)
+- Final seeds: 1 Hankson (12-2), 2 Many People Are Saying (8-6), 3 Greenwell (11-3), 4 HuPhers (7-7), 5 Hooligans (9-5), 6 Prison Wallets (6-8)
+- Consolation: 7 The Max, 8 Dirty Beers, 9 Shoulda Played, 10 Baune, 11 Spreitzer, 12 Corbett
+- `tools/build_playoffs_round.py "<spreadsheet>.xlsx"`: final standings + playoff simulation from all 14 weeks (equal weight)
+  - writes `po15.json` (raw odds); `2026.json` text (summary, notes, last-week review) is written by hand
+- Each week: update the bracket with real results, rerun odds for teams still alive, rewrite the summary

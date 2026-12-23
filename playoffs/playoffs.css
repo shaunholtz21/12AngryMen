@@ -86,3 +86,37 @@
 .po-rules li::marker { color: var(--muted); }
 .po-rules b { font-weight: 700; }
 .po-rules-note { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.35rem; }
+
+/* Round 1 feature (playoff edition) */
+.po-r1-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 0.9rem; }
+.po-r1-tile { border: 1px solid rgba(229,57,53,0.35); border-radius: 0.8rem; background: rgba(5,6,8,0.55); padding: 1rem; display: flex; flex-direction: column; gap: 0.6rem; }
+.po-r1-teams { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 0.6rem; }
+.po-r1-team { text-align: center; padding: 0.6rem 0.4rem; border-radius: 0.6rem; border: 1px solid var(--border-subtle); }
+.po-r1-team.fav { background: var(--accent-soft); border-color: rgba(229,57,53,0.5); }
+.po-r1-seed { font-size: 0.7rem; color: var(--muted); letter-spacing: 0.1em; }
+.po-r1-name { font-size: 1rem; font-weight: 800; line-height: 1.25; margin: 0.15rem 0; }
+.po-r1-stats { font-size: 0.72rem; color: var(--muted); }
+.po-r1-prob { font-size: 1.6rem; font-weight: 800; margin-top: 0.2rem; font-variant-numeric: tabular-nums; }
+.po-r1-team:not(.fav) .po-r1-prob { color: var(--muted); }
+.po-r1-vs { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.12em; }
+.po-r1-note { font-size: 0.84rem; line-height: 1.5; }
+.po-r1-h2h { font-size: 0.78rem; color: var(--muted); }
+.po-byes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.po-bye { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.85rem; padding: 0.7rem 0.9rem; border: 1px dashed rgba(229,57,53,0.35); border-radius: 0.8rem; }
+.po-bye span:not(.po-seed-num) { font-size: 0.78rem; color: var(--muted); }
+@media (max-width: 760px) { .po-r1-grid, .po-byes { grid-template-columns: minmax(0, 1fr); } }
+
+/* Last week's calls */
+.po-lw { list-style: none; display: flex; flex-direction: column; gap: 0.65rem; margin-top: 0.5rem; }
+.po-lw li { display: flex; gap: 0.6rem; font-size: 0.84rem; }
+.po-lw li b { display: block; font-weight: 600; }
+.po-lw li span:not(.po-lw-mark) { color: var(--muted); font-size: 0.8rem; }
+.po-lw-mark { flex-shrink: 0; width: 1.4rem; height: 1.4rem; border-radius: 999px; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800; }
+.po-lw li.hit .po-lw-mark { background: rgba(76,175,80,0.2); color: #81c784; }
+.po-lw li.miss .po-lw-mark { background: var(--accent-soft); color: var(--accent); }
+.po-consol { margin-top: 0.8rem; padding-top: 0.7rem; border-top: 1px solid var(--border-subtle); line-height: 1.5; }
+.po-consol .po-how { font-size: 0.75rem; color: var(--muted); }
+@media (max-width: 600px) {
+  .po-wrap .card-header { flex-wrap: wrap; row-gap: 0.2rem; }
+  .po-wrap .card-header .card-title { flex: 1 1 100%; }
+}

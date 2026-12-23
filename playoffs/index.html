@@ -35,13 +35,14 @@
           <p class="hero-sub" id="po-headline"></p>
         </div>
 
-        <!-- WEEK 14: GAMES THAT DECIDE IT -->
+        <!-- ROUND 1 -->
         <section class="card po-feature p-lg">
           <div class="card-header">
-            <h3 class="card-title">🔥 Week 14: The Games That Decide It All</h3>
-            <div class="card-meta">Final week of the regular season</div>
+            <h3 class="card-title">🔥 Week 15: Round 1</h3>
+            <div class="card-meta">Win or go home</div>
           </div>
-          <div class="po-watch-grid" id="po-watch"></div>
+          <div class="po-r1-grid" id="po-r1"></div>
+          <div class="po-byes" id="po-byes"></div>
         </section>
 
         <div class="po-grid mt-lg">
@@ -55,17 +56,23 @@
               <div class="card-body" id="po-summary"></div>
             </section>
 
+            <section class="card card-soft p-lg">
+              <div class="card-header">
+                <h3 class="card-title">🎯 <span id="po-lw-title">How Last Week's Picture Did</span></h3>
+              </div>
+              <ul class="po-lw" id="po-lw"></ul>
+            </section>
           </div>
 
           <!-- RIGHT -->
           <aside class="po-col">
             <section class="card card-soft p-lg">
               <div class="card-header">
-                <h3 class="card-title">🔢 Projected Seeds</h3>
+                <h3 class="card-title">🔢 Final Seeds</h3>
               </div>
               <ol class="po-seeds" id="po-seeds"></ol>
+              <div class="po-consol" id="po-consol"></div>
             </section>
-
             <section class="card card-soft p-lg po-rules">
               <div class="card-header">
                 <h3 class="card-title">📖 How Seeding Works</h3>
@@ -94,16 +101,14 @@
                 <li>Total points scored</li>
               </ol>
             </section>
-
           </aside>
         </div>
-
 
         <!-- ODDS -->
         <section class="card card-soft p-lg mt-lg">
           <div class="card-header">
-            <h3 class="card-title">📊 Playoff &amp; Title Odds</h3>
-            <div class="card-meta" id="po-odds-meta">Sorted by playoff odds</div>
+            <h3 class="card-title">📊 Title Odds</h3>
+            <div class="card-meta">Chance to reach each round</div>
           </div>
           <div class="po-table-wrap">
             <table class="po-table" id="po-odds"></table>
@@ -114,7 +119,7 @@
         <section class="card card-soft p-lg mt-lg">
           <div class="card-header">
             <h3 class="card-title">🏆 Projected Bracket</h3>
-            <div class="card-meta" id="po-bracket-meta"></div>
+            <div class="card-meta">Favorite advances in each game</div>
           </div>
           <div class="po-bracket" id="po-bracket"></div>
         </section>
