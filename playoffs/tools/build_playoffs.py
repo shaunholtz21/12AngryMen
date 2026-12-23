@@ -65,7 +65,7 @@ for _ in range(N):
     semis[f1]+=1;semis[f2]+=1
     final[f1]+=1;final[f2]+=1
     champ[play(f1,f2)]+=1
-RENAME={'FTP':'Many People Are Saying'}  # team renamed Dec 2026; spreadsheet still says FTP
+RENAME={'FTP':'Many People Are Saying','Shoulda Played The Other Guy':'Shoulda Drafted The Other Guy'}  # team renamed Dec 2026; spreadsheet still says FTP
 nm=lambda t:RENAME.get(S[t][0],S[t][0])
 top=bracket.most_common(1)[0]
 s=list(top[0])

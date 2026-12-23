@@ -22,7 +22,7 @@ e=sorted(EAST,key=key);w=sorted(WEST,key=key)
 d1=sorted([e[0],w[0]],key=key);d2=sorted([e[1],w[1]],key=key)
 rest=sorted([t for t in S if t not in d1+d2],key=key)
 seeds=d1+d2+rest
-RN={'FTP':'Many People Are Saying'}
+RN={'FTP':'Many People Are Saying','Shoulda Played The Other Guy':'Shoulda Drafted The Other Guy'}
 nm=lambda t:RN.get(S[t][0],S[t][0])
 for i,t in enumerate(seeds): print(i+1,f"{nm(t):30s}{div[t]:5s} {W[t]}-{L[t]} div {DW[t]}-{DL[t]} PF {PF[t]:.2f} PA {PA[t]:.2f}")
 mu={t:st.mean(S[t][1]) for t in S}; sd={t:st.stdev(S[t][1]) for t in S}

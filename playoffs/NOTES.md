@@ -16,7 +16,7 @@ Playoff edition (Week 15, Round 1) built on branch `playoffs-week15`.
 ## League rules used
 - Seeds 1-2: division winners. Seeds 3-4: division runners-up. Seeds 5-6: wildcards (next best overall records).
 - Tiebreakers for everything: overall record, then division record, then total points.
-- West: Greenwell, Hankson, Hooligans, Shoulda Played, Baune, Corbett. East: Many People Are Saying (MPAS, formerly FTP; still "FTP" in the spreadsheet), HuPhers, The Max, Prison Wallets, Spreitzer, Dirty Beers.
+- West: Greenwell, Hankson, Hooligans, Shoulda Drafted The Other Guy ("Shoulda Played" in the spreadsheet), Baune, Corbett. East: Many People Are Saying (MPAS, "FTP" in the spreadsheet), HuPhers, The Max, Prison Wallets, Spreitzer, Dirty Beers.
 - Bracket: #1 and #2 byes (Wk 15); #4 v #5 and #3 v #6; semis Wk 16; Angry Bowl Wk 17.
 
 ## Where the forecast stands (live Week 13, 100k sims)

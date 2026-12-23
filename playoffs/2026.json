@@ -102,7 +102,7 @@
     },
     {
       "seed": 9,
-      "team": "Shoulda Played The Other Guy",
+      "team": "Shoulda Drafted The Other Guy",
       "record": "6-8"
     },
     {
@@ -261,7 +261,7 @@
         "home": "Team Baune",
         "homeSeed": 10,
         "homeScore": 105.38,
-        "away": "Shoulda Played The Other Guy",
+        "away": "Shoulda Drafted The Other Guy",
         "awaySeed": 9,
         "awayScore": 100.74,
         "winner": "Team Baune",
