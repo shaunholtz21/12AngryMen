@@ -242,5 +242,41 @@
       "title": 0.06
     }
   ],
-  "method": "200,000 simulated playoffs. Each team's weekly score is modeled from all its 2026 games (14 regular-season weeks, plus Round 1 for teams that played), weighted equally. Win odds compare the two teams' scoring averages and week-to-week swings."
+  "method": "200,000 simulated playoffs. Each team's weekly score is modeled from all its 2026 games (14 regular-season weeks, plus Round 1 for teams that played), weighted equally. Win odds compare the two teams' scoring averages and week-to-week swings.",
+  "consolationResults": {
+    "title": "Consolation Bracket",
+    "meta": "Week 15 results",
+    "games": [
+      {
+        "home": "The Max",
+        "homeSeed": 7,
+        "homeScore": 117.64,
+        "away": "Dirty Beers",
+        "awaySeed": 8,
+        "awayScore": 116.86,
+        "winner": "The Max",
+        "note": "Closest game of the week, decided by 0.78. Josh Allen scored 32.54; Tetairoa McMillan's 34.1 for Dirty Beers wasn't quite enough."
+      },
+      {
+        "home": "Team Baune",
+        "homeSeed": 10,
+        "homeScore": 105.38,
+        "away": "Shoulda Played The Other Guy",
+        "awaySeed": 9,
+        "awayScore": 100.74,
+        "winner": "Team Baune",
+        "note": "Braelon Allen (20.6), Justin Jefferson (19.4) and Harold Fannin Jr. (18.4) carried Baune past the higher seed."
+      },
+      {
+        "home": "Team Spreitzer",
+        "homeSeed": 11,
+        "homeScore": 109.98,
+        "away": "Team Corbett",
+        "awaySeed": 12,
+        "awayScore": 100.68,
+        "winner": "Team Spreitzer",
+        "note": "The Lions defense put up 19.0. Corbett started Jared Goff (6.58) with Joe Milton III (22.8) on his bench."
+      }
+    ]
+  }
 }

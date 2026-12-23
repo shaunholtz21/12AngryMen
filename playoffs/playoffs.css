@@ -129,3 +129,8 @@
 .po-game.done { position: relative; }
 .po-final-tag { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); padding: 0.2rem 0.65rem 0.3rem; border-top: 1px solid var(--border-subtle); }
 .po-team .po-pct { font-variant-numeric: tabular-nums; }
+
+/* Consolation results */
+.po-cr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 0.75rem; }
+.po-cr-game p { font-size: 0.78rem; color: var(--muted); margin-top: 0.45rem; line-height: 1.45; }
+@media (max-width: 880px) { .po-cr-grid { grid-template-columns: minmax(0, 1fr); } }

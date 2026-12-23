@@ -109,5 +109,20 @@ document.addEventListener("DOMContentLoaded", async () => {
       <div class="po-champ-sub">${Math.round(champ * 100)}% to win it all</div>
     </div></div>`;
 
+  // ---------- Consolation ----------
+  const cr = d.consolationResults;
+  if (cr && cr.games && cr.games.length) {
+    $("po-cr-title").textContent = cr.title || "Consolation Bracket";
+    $("po-cr-meta").textContent = cr.meta || "";
+    const line = (name, seed, score, win) => `<div class="po-team ${win ? "win" : "lost"}"><span class="po-sd">#${seed}</span><span class="po-nm">${esc(name)}</span><span class="po-pct">${Number(score).toFixed(2)}</span></div>`;
+    $("po-cr").innerHTML = cr.games.map(g => `
+      <div class="po-cr-game">
+        <div class="po-game done">${line(g.home, g.homeSeed, g.homeScore, g.winner === g.home)}${line(g.away, g.awaySeed, g.awayScore, g.winner === g.away)}</div>
+        <p>${esc(g.note || "")}</p>
+      </div>`).join("");
+  } else {
+    $("po-consol-card").remove();
+  }
+
   $("po-method").textContent = d.method || "";
 });
