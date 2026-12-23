@@ -1,0 +1,70 @@
+{
+ "mu": {
+  "Team Hankson": 129.43857142857144,
+  "Many People Are Saying": 117.50142857142858,
+  "Team Greenwell": 127.15066666666667,
+  "HuPhers": 103.80266666666667
+ },
+ "sd": {
+  "Team Hankson": 23.034384283949493,
+  "Many People Are Saying": 22.565020532859076,
+  "Team Greenwell": 26.358807545829826,
+  "HuPhers": 22.339149320888485
+ },
+ "final": {
+  "Team Hankson": 0.78767,
+  "Many People Are Saying": 0.390845,
+  "Team Greenwell": 0.609155,
+  "HuPhers": 0.21233
+ },
+ "title": {
+  "Team Hankson": 0.451205,
+  "Many People Are Saying": 0.164355,
+  "Team Greenwell": 0.324215,
+  "HuPhers": 0.060225
+ },
+ "pw": {
+  "Team Hankson|Many People Are Saying": 0.6443822440127844,
+  "Team Hankson|Team Greenwell": 0.5260558559444695,
+  "Team Hankson|HuPhers": 0.7878352134851909,
+  "Many People Are Saying|Team Hankson": 0.35561775598721557,
+  "Many People Are Saying|Team Greenwell": 0.3904715427297256,
+  "Many People Are Saying|HuPhers": 0.6669198939709258,
+  "Team Greenwell|Team Hankson": 0.4739441440555305,
+  "Team Greenwell|Many People Are Saying": 0.6095284572702744,
+  "Team Greenwell|HuPhers": 0.7503970558709173,
+  "HuPhers|Team Hankson": 0.21216478651480908,
+  "HuPhers|Many People Are Saying": 0.33308010602907423,
+  "HuPhers|Team Greenwell": 0.24960294412908268
+ },
+ "pairs": [
+  [
+   [
+    "Team Hankson",
+    "Team Greenwell"
+   ],
+   0.48091
+  ],
+  [
+   [
+    "Team Hankson",
+    "Many People Are Saying"
+   ],
+   0.30676
+  ],
+  [
+   [
+    "HuPhers",
+    "Team Greenwell"
+   ],
+   0.128245
+  ],
+  [
+   [
+    "HuPhers",
+    "Many People Are Saying"
+   ],
+   0.084085
+  ]
+ ]
+}

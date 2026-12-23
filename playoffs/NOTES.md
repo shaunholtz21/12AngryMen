@@ -46,3 +46,9 @@ Projected field is the same in every model: Greenwell, FTP, Hankson, HuPhers, Ho
 - `tools/build_playoffs_round.py "<spreadsheet>.xlsx"`: final standings + playoff simulation from all 14 weeks (equal weight)
   - writes `po15.json` (raw odds); `2026.json` text (summary, notes, last-week review) is written by hand
 - Each week: update the bracket with real results, rerun odds for teams still alive, rewrite the summary
+
+## Week 15 (Round 1) results, entered by hand from box scores
+- #4 HuPhers 93.06 def. #5 Hooligans 69.90 (upset; Hooligans' best lineup was 121.48)
+- #3 Greenwell 135.00 def. #6 Prison Wallets 113.38
+- Semis (Wk 16): #1 Hankson vs #4 HuPhers; #2 Many People Are Saying vs #3 Greenwell
+- Playoff scores are NOT in the spreadsheet; they're added to each team's sample by hand (see tools/semis_odds_2026.json)

@@ -120,3 +120,12 @@
   .po-wrap .card-header { flex-wrap: wrap; row-gap: 0.2rem; }
   .po-wrap .card-header .card-title { flex: 1 1 100%; }
 }
+
+/* Semifinal edition */
+.po-lw li.note .po-lw-mark { background: rgba(255,255,255,0.08); color: var(--muted); }
+.po-seeds li.po-out-seed { opacity: 0.5; }
+.po-seeds li.po-out-seed .po-seed-num { border-color: var(--muted); }
+.po-team.lost .po-nm { text-decoration: line-through; text-decoration-color: rgba(255,255,255,0.35); }
+.po-game.done { position: relative; }
+.po-final-tag { font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); padding: 0.2rem 0.65rem 0.3rem; border-top: 1px solid var(--border-subtle); }
+.po-team .po-pct { font-variant-numeric: tabular-nums; }

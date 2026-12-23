@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "asOf": "Playoffs \u00b7 Week 15: Round 1",
-  "headline": "Hankson grabbed the bye on the final Sunday. Now he's the team to beat.",
+  "asOf": "Playoffs \u00b7 Week 16: Semifinals",
+  "headline": "HuPhers pulled the upset, Greenwell snapped out of his slump. Four teams left.",
   "simulations": 200000,
   "seeds": [
     {
@@ -14,7 +14,9 @@
       "pf": 1812.14,
       "avg": 129.4,
       "low": 104.1,
-      "high": 173.22
+      "high": 173.22,
+      "status": "Semifinal vs #4 HuPhers",
+      "out": false
     },
     {
       "seed": 2,
@@ -26,7 +28,9 @@
       "pf": 1645.02,
       "avg": 117.5,
       "low": 75.12,
-      "high": 150.44
+      "high": 150.44,
+      "status": "Semifinal vs #3 Greenwell",
+      "out": false
     },
     {
       "seed": 3,
@@ -36,9 +40,11 @@
       "record": "11-3",
       "divRecord": "8-2",
       "pf": 1772.26,
-      "avg": 126.6,
+      "avg": 127.2,
       "low": 95.88,
-      "high": 186.68
+      "high": 186.68,
+      "status": "Beat Prison Wallets 135.00\u2013113.38",
+      "out": false
     },
     {
       "seed": 4,
@@ -48,9 +54,11 @@
       "record": "7-7",
       "divRecord": "6-4",
       "pf": 1463.98,
-      "avg": 104.6,
+      "avg": 103.8,
       "low": 71.94,
-      "high": 143.02
+      "high": 143.02,
+      "status": "Beat Hooligans 93.06\u201369.90",
+      "out": false
     },
     {
       "seed": 5,
@@ -62,7 +70,9 @@
       "pf": 1744.8,
       "avg": 124.6,
       "low": 89.66,
-      "high": 171.76
+      "high": 171.76,
+      "status": "Out in Round 1",
+      "out": true
     },
     {
       "seed": 6,
@@ -74,7 +84,9 @@
       "pf": 1594.88,
       "avg": 113.9,
       "low": 78.82,
-      "high": 154.42
+      "high": 154.42,
+      "status": "Out in Round 1",
+      "out": true
     }
   ],
   "consolation": [
@@ -109,69 +121,90 @@
       "record": "4-10"
     }
   ],
-  "round1": [
+  "featureTitle": "\ud83d\udd25 Week 16: Semifinals",
+  "featureMeta": "Winners play in the Angry Bowl",
+  "feature": [
     {
-      "label": "#4 vs #5",
+      "label": "#1 vs #4",
       "game": {
-        "home": "HuPhers",
-        "away": "Hooligans",
-        "winner": "Hooligans",
-        "winProb": 0.73
+        "home": "Team Hankson",
+        "away": "HuPhers",
+        "winner": "Team Hankson",
+        "winProb": 0.79
       },
-      "h2h": "Week 6: Hooligans 113.40, HuPhers 79.18",
-      "note": "Hooligans have the league's 3rd-best scoring average (124.6) and are hot (136.0 over the last 3). HuPhers got in at 7-7 despite the worst all-play record in the league."
+      "h2h": "Week 7: Hankson 116.12, HuPhers 92.30",
+      "note": "Hankson comes off the bye as the league's best team: 129.4 a week and never below 104. HuPhers are the lowest-scoring team left (103.8), but they just knocked out a 73% favorite."
     },
     {
-      "label": "#3 vs #6",
+      "label": "#2 vs #3",
       "game": {
-        "home": "Team Greenwell",
-        "away": "The Prison Wallets",
+        "home": "Many People Are Saying",
+        "away": "Team Greenwell",
         "winner": "Team Greenwell",
-        "winProb": 0.63
+        "winProb": 0.61
       },
-      "h2h": "Week 4: Greenwell 149.18, Prison Wallets 132.72",
-      "note": "Greenwell has the higher ceiling (186.68), but he's slumping: 110, 101, 96 the last three weeks, and the slide cost him the bye. The Prison Wallets needed three results to break their way in Week 14 and got all three."
+      "h2h": "Week 7: Greenwell 97.26, Many People Are Saying 92.92",
+      "note": "Greenwell broke a three-week slide with 135.0, his best since Week 10. Many People Are Saying is the lower-scoring team (117.5) but swings wildly: 150, 75 and 143 in their last three games."
     }
   ],
-  "byes": [
-    {
-      "seed": 1,
-      "team": "Team Hankson",
-      "note": "Hankson dropped 166.1 on MPAS while Greenwell lost to Dirty Beers. Waits for the #4/#5 winner."
-    },
-    {
-      "seed": 2,
-      "team": "Many People Are Saying",
-      "note": "East champs at 8-6. Wait for the #3/#6 winner."
-    }
+  "byes": [],
+  "summary": [
+    "Round 1 split our picks. HuPhers knocked out Hooligans 93.06 to 69.90 as 27% underdogs, and Greenwell handled the Prison Wallets 135.00 to 113.38 as expected.",
+    "The Hooligans loss was self-inflicted. Drake London and Jakobi Meyers both started and scored zero, the Bengals defense went for -8, and 25.0 from Khalil Shakir sat on the bench. Their best possible lineup was 121.48, enough to win by 28.",
+    "The pick is still Team Hankson, now 45% to win it all. He's a 79% favorite over HuPhers, and the most likely Angry Bowl is the rematch everyone wants: Hankson vs Greenwell (48% of simulations), with Hankson a slight 53/47 favorite.",
+    "Greenwell (32%) is a 61% favorite over Many People Are Saying, and the 135.0 is a good sign the slump is over. Many People Are Saying (16%) and HuPhers (6%) are the long shots."
   ],
+  "lastWeek": {
+    "title": "Round 1: how our picks did",
+    "items": [
+      {
+        "call": "#5 Hooligans over #4 HuPhers (73%)",
+        "result": "Missed. HuPhers won 93.06 to 69.90. Hooligans left 51.58 points on their bench.",
+        "hit": false
+      },
+      {
+        "call": "#3 Greenwell over #6 Prison Wallets (63%)",
+        "result": "Greenwell won 135.00 to 113.38. Jordan Love 27.3, Jahmyr Gibbs 30.2, Kenneth Walker III 24.8.",
+        "hit": true
+      },
+      {
+        "call": "Prison Wallets' lineup",
+        "result": "Baker Mayfield (3.88) started over Fernando Mendoza (27.96) and Justin Herbert (22.44). Even their best lineup (147.26) needed Greenwell to have a bad week.",
+        "hit": null
+      }
+    ]
+  },
   "bracket": {
     "round1": [
       {
         "home": "HuPhers",
         "away": "Hooligans",
-        "winner": "Hooligans",
-        "winProb": 0.73
+        "homeScore": 93.06,
+        "awayScore": 69.9,
+        "winner": "HuPhers",
+        "final": true
       },
       {
         "home": "Team Greenwell",
         "away": "The Prison Wallets",
+        "homeScore": 135.0,
+        "awayScore": 113.38,
         "winner": "Team Greenwell",
-        "winProb": 0.63
+        "final": true
       }
     ],
     "semis": [
       {
         "home": "Team Hankson",
-        "away": "Hooligans",
+        "away": "HuPhers",
         "winner": "Team Hankson",
-        "winProb": 0.56
+        "winProb": 0.79
       },
       {
         "home": "Many People Are Saying",
         "away": "Team Greenwell",
         "winner": "Team Greenwell",
-        "winProb": 0.6
+        "winProb": 0.61
       }
     ],
     "final": {
@@ -181,85 +214,33 @@
       "winProb": 0.53
     }
   },
+  "oddsTitle": "Title Odds",
+  "oddsMeta": "Four teams left",
   "odds": [
     {
       "team": "Team Hankson",
       "seed": 1,
-      "semis": 1.0,
-      "final": 0.618,
-      "title": 0.374
-    },
-    {
-      "team": "Many People Are Saying",
-      "seed": 2,
-      "semis": 1.0,
-      "final": 0.451,
-      "title": 0.177
+      "final": 0.788,
+      "title": 0.451
     },
     {
       "team": "Team Greenwell",
       "seed": 3,
-      "semis": 0.63,
-      "final": 0.381,
-      "title": 0.192
+      "final": 0.609,
+      "title": 0.324
+    },
+    {
+      "team": "Many People Are Saying",
+      "seed": 2,
+      "final": 0.391,
+      "title": 0.164
     },
     {
       "team": "HuPhers",
       "seed": 4,
-      "semis": 0.27,
-      "final": 0.062,
-      "title": 0.02
-    },
-    {
-      "team": "Hooligans",
-      "seed": 5,
-      "semis": 0.73,
-      "final": 0.321,
-      "title": 0.176
-    },
-    {
-      "team": "The Prison Wallets",
-      "seed": 6,
-      "semis": 0.37,
-      "final": 0.168,
-      "title": 0.061
+      "final": 0.212,
+      "title": 0.06
     }
   ],
-  "summary": [
-    "Last Sunday rewrote the top of the bracket. Hankson put up 166.1 to beat Many People Are Saying, Greenwell lost to Dirty Beers, and the two West heavyweights traded places: Hankson is the #1 seed with a bye at 12-2, while Greenwell, at 11-3, has to play in Round 1.",
-    "The pick: Team Hankson, 37% to win it all. He's the steadiest team in the league (he hasn't scored below 104 all season), he's scoring 148.8 over the last three weeks, and the bye means he needs two wins instead of three.",
-    "Greenwell is still the second-best team on paper (126.6 per week), but his last three weeks went 110, 101, 96. If he gets past the Prison Wallets, a semifinal against Many People Are Saying and a rematch with Hankson in the Angry Bowl is the most likely path. Hooligans are the dangerous wildcard: their 124.6 average is third in the league, and they're 73% favorites against HuPhers.",
-    "The long shots: the Prison Wallets (6%) needed every Week 14 result to break their way and got them all. HuPhers (2%) are the lowest-scoring playoff team in the field, at 104.6 a week."
-  ],
-  "lastWeek": {
-    "title": "How last week's Playoff Picture did",
-    "items": [
-      {
-        "call": "HuPhers lock the #4 seed with a win over Shoulda Played",
-        "result": "HuPhers won 102.12 to 75.36",
-        "hit": true
-      },
-      {
-        "call": "Prison Wallets need a win, a HuPhers win and a Max loss to steal #6 (15%)",
-        "result": "All three happened. The long shot hit.",
-        "hit": true
-      },
-      {
-        "call": "Greenwell keeps the #1 seed",
-        "result": "Missed. Greenwell lost to Dirty Beers while Hankson won, flipping #1 and #3.",
-        "hit": false
-      },
-      {
-        "call": "Shoulda Played: win and in (54%)",
-        "result": "Lost 102.12 to 75.36 and finished 9th.",
-        "hit": false
-      },
-      {
-        "call": "Projected seeds",
-        "result": "3 of 6 exactly right (#2, #4, #5). All 5 teams we gave 80%+ made it.",
-        "hit": true
-      }
-    ]
-  },
-  "method": "200,000 simulated playoffs. Each team's weekly score is modeled from all 14 regular-season weeks, weighted equally, with no bye-week adjustments. Win odds compare the two teams' scoring averages and week-to-week swings."
+  "method": "200,000 simulated playoffs. Each team's weekly score is modeled from all its 2026 games (14 regular-season weeks, plus Round 1 for teams that played), weighted equally. Win odds compare the two teams' scoring averages and week-to-week swings."
 }
