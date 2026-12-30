@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "asOf": "Playoffs \u00b7 Week 17: The Angry Bowl",
+  "asOf": "Playoffs \u00b7 Week 17: Angry Bowl VI",
   "headline": "Hankson survived by 0.08. AllYourBaseAreBelongToUs posted the week's top score. One game left.",
   "simulations": 200000,
   "seeds": [
@@ -15,7 +15,7 @@
       "avg": 128.9,
       "low": 104.1,
       "high": 173.22,
-      "status": "Angry Bowl vs #2 AllYourBaseAreBelongToUs",
+      "status": "Angry Bowl VI vs #2 AllYourBaseAreBelongToUs",
       "out": false
     },
     {
@@ -29,7 +29,7 @@
       "avg": 119.8,
       "low": 75.12,
       "high": 151.8,
-      "status": "Angry Bowl vs #1 Hankson",
+      "status": "Angry Bowl VI vs #1 Hankson",
       "out": false
     },
     {
@@ -121,7 +121,7 @@
       "record": "4-10"
     }
   ],
-  "featureTitle": "\ud83c\udfc6 Week 17: The Angry Bowl",
+  "featureTitle": "\ud83c\udfc6 Week 17: Angry Bowl VI",
   "featureMeta": "For the title",
   "feature": [
     {
@@ -139,7 +139,7 @@
   "byes": [],
   "summary": [
     "The semifinals went one for two again. Hankson beat HuPhers 120.82 to 120.74, the closest game of the season. HuPhers had Ladd McConkey (10.2) on the bench, and that one swap alone would have won it. AllYourBaseAreBelongToUs then ended Greenwell's run 151.8 to 129.94, with Jaxon Smith-Njigba (27.2), Garrett Wilson (25.6), D'Andre Swift (22.0) and Sean Tucker (21.9) all over 20.",
-    "So the Angry Bowl is the 1 vs 2 matchup: the two division champions, and the two teams that had first-round byes.",
+    "So Angry Bowl VI is the 1 vs 2 matchup: the two division champions, and the two teams that had first-round byes.",
     "The pick: Team Hankson, a 61% favorite. He scores more on average (128.9 to 119.8), has the higher floor, and beat this same team by 23 in Week 14. We've picked him to win it all every week since the bracket was set.",
     "The case for the upset: AllYourBaseAreBelongToUs is peaking, with 143.08 and 151.8 in their last two games. Hankson got here by just 0.08."
   ],
@@ -207,7 +207,7 @@
       "winProb": 0.61
     }
   },
-  "oddsTitle": "Angry Bowl Odds",
+  "oddsTitle": "Angry Bowl VI Odds",
   "oddsMeta": "Two teams left",
   "odds": [
     {
@@ -271,7 +271,7 @@
     ]
   },
   "banner": {
-    "title": "The Angry Bowl",
+    "title": "Angry Bowl VI",
     "week": "Week 17 \u00b7 Championship",
     "home": {
       "team": "Team Hankson",
@@ -294,5 +294,6 @@
       "season": 2026,
       "week": "week16"
     }
-  }
+  },
+  "finalName": "Angry Bowl VI"
 }

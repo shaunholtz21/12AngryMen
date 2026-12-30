@@ -104,7 +104,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   $("po-bracket").innerHTML = `
     <div class="po-round"><div class="po-round-label">Week 15 · Round 1${b.round1[0].final ? " · Final" : ""}</div>${bye(d.seeds[0].team)}${game(b.round1[0])}${game(b.round1[1])}${bye(d.seeds[1].team)}</div>
     <div class="po-round"><div class="po-round-label">Week 16 · Semifinals${b.semis[0].final ? " · Final" : ""}</div>${game(b.semis[0])}${game(b.semis[1])}</div>
-    <div class="po-round"><div class="po-round-label">Week 17 · Angry Bowl</div>${game(b.final)}</div>
+    <div class="po-round"><div class="po-round-label">Week 17 · ${esc(d.finalName || "Angry Bowl")}</div>${game(b.final)}</div>
     <div class="po-round"><div class="po-champ">
       <div class="po-trophy">🏆</div>
       <div class="po-champ-sub">Projected Champion</div>
