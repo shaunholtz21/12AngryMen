@@ -52,3 +52,11 @@ Projected field is the same in every model: Greenwell, FTP, Hankson, HuPhers, Ho
 - #3 Greenwell 135.00 def. #6 Prison Wallets 113.38
 - Semis (Wk 16): #1 Hankson vs #4 HuPhers; #2 Many People Are Saying vs #3 Greenwell
 - Playoff scores are NOT in the spreadsheet; they're added to each team's sample by hand (see tools/semis_odds_2026.json)
+
+## Week 16 (semifinals) and Angry Bowl setup
+- #1 Hankson 120.82 def. #4 HuPhers 120.74 (closest game of the season)
+- #2 AllYourBaseAreBelongToUs 151.80 def. #3 Greenwell 129.94
+- Team renamed again: FTP -> Many People Are Saying -> AllYourBaseAreBelongToUs (same team; "FTP" in the spreadsheet)
+- Angry Bowl (Wk 17): Hankson 61% vs AllYourBaseAreBelongToUs 39%
+- Home page banner reads `banner` from playoffs/2026.json; delete that key to hide it
+- Weekly Notes supports direct links: weekly-notes/index.html?season=2026&week=week16

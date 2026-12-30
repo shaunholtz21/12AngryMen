@@ -134,3 +134,11 @@
 .po-cr-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 0.75rem; }
 .po-cr-game p { font-size: 0.78rem; color: var(--muted); margin-top: 0.45rem; line-height: 1.45; }
 @media (max-width: 880px) { .po-cr-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* Angry Bowl edition: one featured game */
+.po-r1-grid.single { grid-template-columns: minmax(0, 760px); justify-content: center; }
+.po-r1-grid.single .po-r1-name { font-size: 1.15rem; }
+.po-r1-grid.single .po-r1-prob { font-size: 2rem; }
+.po-r1-name, .po-seeds li div:first-child, .po-watch-game { overflow-wrap: anywhere; }
+@media (max-width: 600px) { .po-r1-grid.single { grid-template-columns: minmax(0, 1fr); } }
+.po-cr-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }

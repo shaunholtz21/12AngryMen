@@ -32,7 +32,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   };
   if (d.featureTitle) $("po-feat-title").textContent = d.featureTitle;
   if (d.featureMeta) $("po-feat-meta").textContent = d.featureMeta;
-  $("po-r1").innerHTML = (d.feature || d.round1).map(m => {
+  const feats = d.feature || d.round1;
+  $("po-r1").classList.toggle("single", feats.length === 1);
+  $("po-r1").innerHTML = feats.map(m => {
     const g = m.game;
     const pHome = g.winner === g.home ? g.winProb : 1 - g.winProb;
     return `<div class="po-r1-tile">
@@ -77,13 +79,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   if (d.oddsTitle) $("po-odds-title").textContent = "📊 " + d.oddsTitle;
   if (d.oddsMeta) $("po-odds-meta").textContent = d.oddsMeta;
   const hasSemis = d.odds.some(o => o.semis !== undefined);
-  $("po-odds").innerHTML = `<thead><tr><th class="num">Seed</th><th>Team</th><th class="num">W-L</th><th class="num">Avg</th><th class="num">High</th><th class="num">Low</th>${hasSemis ? `<th class="num">Semis</th>` : ""}<th class="num">Final</th><th class="num">Title</th></tr></thead><tbody>` +
+  const hasFinal = d.odds.some(o => o.final !== undefined && o.final < 0.995);
+  $("po-odds").innerHTML = `<thead><tr><th class="num">Seed</th><th>Team</th><th class="num">W-L</th><th class="num">Avg</th><th class="num">High</th><th class="num">Low</th>${hasSemis ? `<th class="num">Semis</th>` : ""}${hasFinal ? `<th class="num">Final</th>` : ""}<th class="num">Title</th></tr></thead><tbody>` +
     [...d.odds].sort((a, b) => b.title - a.title).map(o => {
       const t = info[o.team];
       return `<tr><td class="num">#${o.seed}</td><td>${esc(o.team)}</td><td class="num">${t.record}</td>
         <td class="num">${t.avg.toFixed(1)}</td><td class="num">${t.high.toFixed(1)}</td><td class="num">${t.low.toFixed(1)}</td>
         ${hasSemis ? `<td class="num">${o.semis >= 0.995 ? "Bye" : pct(o.semis)}</td>` : ""}
-        <td class="num">${pct(o.final)}</td>
+        ${hasFinal ? `<td class="num">${pct(o.final)}</td>` : ""}
         <td class="num">${bar(o.title, "gold", 80)}${pct(o.title)}</td></tr>`;
     }).join("") + `</tbody>`;
 
@@ -100,7 +103,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const champ = (d.odds.find(o => o.team === b.final.winner) || {}).title || 0;
   $("po-bracket").innerHTML = `
     <div class="po-round"><div class="po-round-label">Week 15 · Round 1${b.round1[0].final ? " · Final" : ""}</div>${bye(d.seeds[0].team)}${game(b.round1[0])}${game(b.round1[1])}${bye(d.seeds[1].team)}</div>
-    <div class="po-round"><div class="po-round-label">Week 16 · Semifinals</div>${game(b.semis[0])}${game(b.semis[1])}</div>
+    <div class="po-round"><div class="po-round-label">Week 16 · Semifinals${b.semis[0].final ? " · Final" : ""}</div>${game(b.semis[0])}${game(b.semis[1])}</div>
     <div class="po-round"><div class="po-round-label">Week 17 · Angry Bowl</div>${game(b.final)}</div>
     <div class="po-round"><div class="po-champ">
       <div class="po-trophy">🏆</div>

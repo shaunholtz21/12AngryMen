@@ -38,6 +38,9 @@
           </p>
         </div>
 
+        <!-- ANGRY BOWL BANNER (filled from playoffs/2026.json; hidden when there is no banner) -->
+        <section class="ab-banner" id="angryBowlBanner" hidden></section>
+
         <!-- LEFT COLUMN: LAST MAN STANDING -->
         <div>
           <section class="card card-soft">
@@ -298,6 +301,46 @@
     loadLmsHome();
     loadFantasyFiverHome();
     loadRingSeekerHome();
+
+    // ------------------------------
+    // Top: Angry Bowl / playoff banner (from the Playoff Picture data)
+    // ------------------------------
+    async function loadAngryBowlBanner() {
+      const el = document.getElementById("angryBowlBanner");
+      if (!el) return;
+      try {
+        const d = await fetch("playoffs/2026.json", { cache: "no-store" }).then((r) => r.json());
+        const b = d.banner;
+        if (!b) return;
+        const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+        const side = (t, fav) => `
+          <div class="ab-team ${fav ? "fav" : ""}">
+            <div class="ab-seed">#${t.seed} seed · ${esc(t.record)}</div>
+            <div class="ab-name">${esc(t.team)}</div>
+            <div class="ab-prob">${Math.round(t.prob * 100)}%</div>
+            <div class="ab-semi">${esc(t.semi)}</div>
+          </div>`;
+        const r = b.recap;
+        el.innerHTML = `
+          <div class="ab-head">
+            <div class="ab-week">${esc(b.week)}</div>
+            <h2 class="ab-title">🏆 ${esc(b.title)}</h2>
+          </div>
+          <div class="ab-matchup">
+            ${side(b.home, b.home.prob >= b.away.prob)}
+            <div class="ab-vs">vs</div>
+            ${side(b.away, b.away.prob > b.home.prob)}
+          </div>
+          <div class="ab-links">
+            <a class="ab-btn primary" href="playoffs/index.html">Playoff Picture &amp; prediction</a>
+            ${r ? `<a class="ab-btn" href="weekly-notes/index.html?season=${encodeURIComponent(r.season)}&week=${encodeURIComponent(r.week)}">${esc(r.label)}</a>` : ""}
+          </div>`;
+        el.hidden = false;
+      } catch (err) {
+        console.error("Angry Bowl banner failed:", err);
+      }
+    }
+    loadAngryBowlBanner();
   </script>
 </body>
 </html>

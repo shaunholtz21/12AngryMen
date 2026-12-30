@@ -9,6 +9,11 @@ document.addEventListener("DOMContentLoaded", () => {
   // If these elements don't exist, we're not on the Weekly Notes page
   if (!seasonSelect || !weekSelect || !loadBtn || !contentDiv) return;
 
+  // Optional direct link: weekly-notes/index.html?season=2026&week=week16
+  const params = new URLSearchParams(window.location.search);
+  const wantSeason = params.get("season");
+  const wantWeek = params.get("week");
+
   // ------------------------------
   // Load Seasons
   // ------------------------------
@@ -26,8 +31,17 @@ document.addEventListener("DOMContentLoaded", () => {
         seasonSelect.appendChild(opt);
       });
 
-      // Load weeks for the newest season
-      loadWeeks(data.seasons[0]);
+      // Load weeks for the linked season if there is one, else the newest season
+      if (wantSeason && data.seasons.map(String).includes(wantSeason)) {
+        seasonSelect.value = wantSeason;
+        await loadWeeks(wantSeason);
+        if (wantWeek && [...weekSelect.options].some(o => o.value === wantWeek)) {
+          weekSelect.value = wantWeek;
+          loadRecap();
+        }
+      } else {
+        loadWeeks(data.seasons[0]);
+      }
     } catch (err) {
       console.error("Failed to load seasons:", err);
     }

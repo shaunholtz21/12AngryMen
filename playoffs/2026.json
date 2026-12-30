@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "asOf": "Playoffs \u00b7 Week 16: Semifinals",
-  "headline": "HuPhers pulled the upset, Greenwell snapped out of his slump. Four teams left.",
+  "asOf": "Playoffs \u00b7 Week 17: The Angry Bowl",
+  "headline": "Hankson survived by 0.08. AllYourBaseAreBelongToUs posted the week's top score. One game left.",
   "simulations": 200000,
   "seeds": [
     {
@@ -12,24 +12,24 @@
       "record": "12-2",
       "divRecord": "8-2",
       "pf": 1812.14,
-      "avg": 129.4,
+      "avg": 128.9,
       "low": 104.1,
       "high": 173.22,
-      "status": "Semifinal vs #4 HuPhers",
+      "status": "Angry Bowl vs #2 AllYourBaseAreBelongToUs",
       "out": false
     },
     {
       "seed": 2,
-      "team": "Many People Are Saying",
-      "how": "East champ",
+      "team": "AllYourBaseAreBelongToUs",
+      "how": "East champ (formerly Many People Are Saying)",
       "division": "East",
       "record": "8-6",
       "divRecord": "6-4",
       "pf": 1645.02,
-      "avg": 117.5,
+      "avg": 119.8,
       "low": 75.12,
-      "high": 150.44,
-      "status": "Semifinal vs #3 Greenwell",
+      "high": 151.8,
+      "status": "Angry Bowl vs #1 Hankson",
       "out": false
     },
     {
@@ -43,8 +43,8 @@
       "avg": 127.2,
       "low": 95.88,
       "high": 186.68,
-      "status": "Beat Prison Wallets 135.00\u2013113.38",
-      "out": false
+      "status": "Out in the semifinals",
+      "out": true
     },
     {
       "seed": 4,
@@ -57,8 +57,8 @@
       "avg": 103.8,
       "low": 71.94,
       "high": 143.02,
-      "status": "Beat Hooligans 93.06\u201369.90",
-      "out": false
+      "status": "Out in the semifinals",
+      "out": true
     },
     {
       "seed": 5,
@@ -121,55 +121,44 @@
       "record": "4-10"
     }
   ],
-  "featureTitle": "\ud83d\udd25 Week 16: Semifinals",
-  "featureMeta": "Winners play in the Angry Bowl",
+  "featureTitle": "\ud83c\udfc6 Week 17: The Angry Bowl",
+  "featureMeta": "For the title",
   "feature": [
     {
-      "label": "#1 vs #4",
+      "label": "#1 vs #2",
       "game": {
         "home": "Team Hankson",
-        "away": "HuPhers",
+        "away": "AllYourBaseAreBelongToUs",
         "winner": "Team Hankson",
-        "winProb": 0.79
-      },
-      "h2h": "Week 7: Hankson 116.12, HuPhers 92.30",
-      "note": "Hankson comes off the bye as the league's best team: 129.4 a week and never below 104. HuPhers are the lowest-scoring team left (103.8), but they just knocked out a 73% favorite."
-    },
-    {
-      "label": "#2 vs #3",
-      "game": {
-        "home": "Many People Are Saying",
-        "away": "Team Greenwell",
-        "winner": "Team Greenwell",
         "winProb": 0.61
       },
-      "h2h": "Week 7: Greenwell 97.26, Many People Are Saying 92.92",
-      "note": "Greenwell broke a three-week slide with 135.0, his best since Week 10. Many People Are Saying is the lower-scoring team (117.5) but swings wildly: 150, 75 and 143 in their last three games."
+      "h2h": "Week 14: Hankson 166.10, AllYourBaseAreBelongToUs 143.08",
+      "note": "Hankson is the most consistent team in the league: 128.9 a week, never below 104, and 131.3 over his last three. AllYourBaseAreBelongToUs is hotter right now, off 143.08 and a season-high 151.8, but they've also had a 75.12 in the last month. They met once this season, in Week 14, and Hankson won by 23 to take the #1 seed."
     }
   ],
   "byes": [],
   "summary": [
-    "Round 1 split our picks. HuPhers knocked out Hooligans 93.06 to 69.90 as 27% underdogs, and Greenwell handled the Prison Wallets 135.00 to 113.38 as expected.",
-    "The Hooligans loss was self-inflicted. Drake London and Jakobi Meyers both started and scored zero, the Bengals defense went for -8, and 25.0 from Khalil Shakir sat on the bench. Their best possible lineup was 121.48, enough to win by 28.",
-    "The pick is still Team Hankson, now 45% to win it all. He's a 79% favorite over HuPhers, and the most likely Angry Bowl is the rematch everyone wants: Hankson vs Greenwell (48% of simulations), with Hankson a slight 53/47 favorite.",
-    "Greenwell (32%) is a 61% favorite over Many People Are Saying, and the 135.0 is a good sign the slump is over. Many People Are Saying (16%) and HuPhers (6%) are the long shots."
+    "The semifinals went one for two again. Hankson beat HuPhers 120.82 to 120.74, the closest game of the season. HuPhers had Ladd McConkey (10.2) on the bench, and that one swap alone would have won it. AllYourBaseAreBelongToUs then ended Greenwell's run 151.8 to 129.94, with Jaxon Smith-Njigba (27.2), Garrett Wilson (25.6), D'Andre Swift (22.0) and Sean Tucker (21.9) all over 20.",
+    "So the Angry Bowl is the 1 vs 2 matchup: the two division champions, and the two teams that had first-round byes.",
+    "The pick: Team Hankson, a 61% favorite. He scores more on average (128.9 to 119.8), has the higher floor, and beat this same team by 23 in Week 14. We've picked him to win it all every week since the bracket was set.",
+    "The case for the upset: AllYourBaseAreBelongToUs is peaking, with 143.08 and 151.8 in their last two games. Hankson got here by just 0.08."
   ],
   "lastWeek": {
-    "title": "Round 1: how our picks did",
+    "title": "Semifinals: how our picks did",
     "items": [
       {
-        "call": "#5 Hooligans over #4 HuPhers (73%)",
-        "result": "Missed. HuPhers won 93.06 to 69.90. Hooligans left 51.58 points on their bench.",
-        "hit": false
-      },
-      {
-        "call": "#3 Greenwell over #6 Prison Wallets (63%)",
-        "result": "Greenwell won 135.00 to 113.38. Jordan Love 27.3, Jahmyr Gibbs 30.2, Kenneth Walker III 24.8.",
+        "call": "#1 Hankson over #4 HuPhers (79%)",
+        "result": "Right, barely. Hankson won 120.82 to 120.74, the closest game of the season.",
         "hit": true
       },
       {
-        "call": "Prison Wallets' lineup",
-        "result": "Baker Mayfield (3.88) started over Fernando Mendoza (27.96) and Justin Herbert (22.44). Even their best lineup (147.26) needed Greenwell to have a bad week.",
+        "call": "#3 Greenwell over #2 AllYourBaseAreBelongToUs (61%)",
+        "result": "Missed. AllYourBaseAreBelongToUs won 151.8 to 129.94. Greenwell had Caleb Douglas (26.0) on his bench.",
+        "hit": false
+      },
+      {
+        "call": "Playoff picks so far",
+        "result": "2 of 4 games right. Our champion pick, Hankson, is still alive.",
         "hit": null
       }
     ]
@@ -197,86 +186,113 @@
       {
         "home": "Team Hankson",
         "away": "HuPhers",
+        "homeScore": 120.82,
+        "awayScore": 120.74,
         "winner": "Team Hankson",
-        "winProb": 0.79
+        "final": true
       },
       {
-        "home": "Many People Are Saying",
+        "home": "AllYourBaseAreBelongToUs",
         "away": "Team Greenwell",
-        "winner": "Team Greenwell",
-        "winProb": 0.61
+        "homeScore": 151.8,
+        "awayScore": 129.94,
+        "winner": "AllYourBaseAreBelongToUs",
+        "final": true
       }
     ],
     "final": {
       "home": "Team Hankson",
-      "away": "Team Greenwell",
+      "away": "AllYourBaseAreBelongToUs",
       "winner": "Team Hankson",
-      "winProb": 0.53
+      "winProb": 0.61
     }
   },
-  "oddsTitle": "Title Odds",
-  "oddsMeta": "Four teams left",
+  "oddsTitle": "Angry Bowl Odds",
+  "oddsMeta": "Two teams left",
   "odds": [
     {
       "team": "Team Hankson",
       "seed": 1,
-      "final": 0.788,
-      "title": 0.451
+      "final": 1.0,
+      "title": 0.61
     },
     {
-      "team": "Team Greenwell",
-      "seed": 3,
-      "final": 0.609,
-      "title": 0.324
-    },
-    {
-      "team": "Many People Are Saying",
+      "team": "AllYourBaseAreBelongToUs",
       "seed": 2,
-      "final": 0.391,
-      "title": 0.164
-    },
-    {
-      "team": "HuPhers",
-      "seed": 4,
-      "final": 0.212,
-      "title": 0.06
+      "final": 1.0,
+      "title": 0.39
     }
   ],
-  "method": "200,000 simulated playoffs. Each team's weekly score is modeled from all its 2026 games (14 regular-season weeks, plus Round 1 for teams that played), weighted equally. Win odds compare the two teams' scoring averages and week-to-week swings.",
+  "method": "Win odds compare each team's scoring average and week-to-week swings, using all its 2026 games (14 regular-season weeks plus its playoff games), weighted equally.",
   "consolationResults": {
     "title": "Consolation Bracket",
-    "meta": "Week 15 results",
+    "meta": "Week 16 results",
     "games": [
       {
-        "home": "The Max",
-        "homeSeed": 7,
-        "homeScore": 117.64,
-        "away": "Dirty Beers",
-        "awaySeed": 8,
-        "awayScore": 116.86,
-        "winner": "The Max",
-        "note": "Closest game of the week, decided by 0.78. Josh Allen scored 32.54; Tetairoa McMillan's 34.1 for Dirty Beers wasn't quite enough."
+        "home": "The Prison Wallets",
+        "homeSeed": 6,
+        "homeScore": 95.08,
+        "away": "Hooligans",
+        "awaySeed": 5,
+        "awayScore": 86.36,
+        "winner": "The Prison Wallets",
+        "note": "Drake London scored 0.0 again, with Khalil Shakir (23.3) on the Hooligans bench for the second week in a row."
       },
       {
         "home": "Team Baune",
         "homeSeed": 10,
-        "homeScore": 105.38,
-        "away": "Shoulda Drafted The Other Guy",
-        "awaySeed": 9,
-        "awayScore": 100.74,
+        "homeScore": 109.48,
+        "away": "The Max",
+        "awaySeed": 7,
+        "awayScore": 83.24,
         "winner": "Team Baune",
-        "note": "Braelon Allen (20.6), Justin Jefferson (19.4) and Harold Fannin Jr. (18.4) carried Baune past the higher seed."
+        "note": "Isaiah Likely put up 22.6 at tight end. The Max got 0.0 from theirs."
       },
       {
-        "home": "Team Spreitzer",
-        "homeSeed": 11,
-        "homeScore": 109.98,
+        "home": "Dirty Beers",
+        "homeSeed": 8,
+        "homeScore": 83.9,
+        "away": "Team Spreitzer",
+        "awaySeed": 11,
+        "awayScore": 56.04,
+        "winner": "Dirty Beers",
+        "note": "Spreitzer's 56.04 was the week's lowest score."
+      },
+      {
+        "home": "Shoulda Drafted The Other Guy",
+        "homeSeed": 9,
+        "homeScore": 99.44,
         "away": "Team Corbett",
         "awaySeed": 12,
-        "awayScore": 100.68,
-        "winner": "Team Spreitzer",
-        "note": "The Lions defense put up 19.0. Corbett started Jared Goff (6.58) with Joe Milton III (22.8) on his bench."
+        "awayScore": 89.0,
+        "winner": "Shoulda Drafted The Other Guy",
+        "note": "Pat Bryant scored 27.1. Corbett's bench had two ways to win it."
       }
     ]
+  },
+  "banner": {
+    "title": "The Angry Bowl",
+    "week": "Week 17 \u00b7 Championship",
+    "home": {
+      "team": "Team Hankson",
+      "seed": 1,
+      "record": "12-2",
+      "avg": 128.9,
+      "prob": 0.61,
+      "semi": "Beat HuPhers 120.82\u2013120.74"
+    },
+    "away": {
+      "team": "AllYourBaseAreBelongToUs",
+      "seed": 2,
+      "record": "8-6",
+      "avg": 119.8,
+      "prob": 0.39,
+      "semi": "Beat Greenwell 151.80\u2013129.94"
+    },
+    "recap": {
+      "label": "Read the Week 16 recap",
+      "season": 2026,
+      "week": "week16"
+    }
   }
 }

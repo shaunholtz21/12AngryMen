@@ -139,7 +139,7 @@ main {
 
 @media (max-width: 880px) {
   .shell {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -160,7 +160,7 @@ main {
 
 @media (max-width: 980px) {
   .home-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -705,3 +705,42 @@ body.lms-page .shell {
   .nav-links { gap: 0.8rem; }
   .nav-links a { font-size: 0.68rem; letter-spacing: 0.06em; white-space: nowrap; }
 }
+
+/* ================================
+   Angry Bowl banner (home page)
+   ================================ */
+.ab-banner {
+  grid-column: 1 / -1;
+  border: 1px solid #d4af37;
+  border-radius: 1rem;
+  padding: 1.4rem 1.5rem;
+  background: radial-gradient(circle at top, rgba(212,175,55,0.18), rgba(5,6,8,0.6) 70%);
+  box-shadow: 0 10px 30px rgba(212,175,55,0.10);
+}
+.ab-banner[hidden] { display: none; }
+.ab-head { text-align: center; margin-bottom: 1rem; }
+.ab-week { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.14em; color: #d4af37; }
+.ab-title { font-size: 1.6rem; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; margin-top: 0.2rem; }
+.ab-matchup { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 1rem; align-items: center; max-width: 760px; margin: 0 auto; }
+.ab-team { text-align: center; padding: 0.9rem 0.6rem; border-radius: 0.8rem; border: 1px solid var(--border-subtle); background: rgba(5,6,8,0.5); }
+.ab-team.fav { border-color: rgba(212,175,55,0.6); }
+.ab-seed { font-size: 0.72rem; color: var(--muted); }
+.ab-name { font-size: 1.1rem; font-weight: 800; line-height: 1.25; margin: 0.25rem 0; overflow-wrap: anywhere; }
+.ab-prob { font-size: 1.8rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.ab-team:not(.fav) .ab-prob { color: var(--muted); }
+.ab-team.fav .ab-prob { color: #d4af37; }
+.ab-semi { font-size: 0.75rem; color: var(--muted); margin-top: 0.2rem; }
+.ab-vs { text-align: center; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); }
+.ab-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-top: 1.1rem; }
+.ab-btn { display: inline-block; padding: 0.55rem 1rem; border-radius: 999px; border: 1px solid var(--border-subtle); font-size: 0.82rem; font-weight: 600; color: var(--text); text-decoration: none; }
+.ab-btn:hover { border-color: #d4af37; }
+.ab-btn.primary { background: #d4af37; border-color: #d4af37; color: #111; }
+@media (max-width: 600px) {
+  .ab-banner { padding: 1.1rem 0.9rem; }
+  .ab-title { font-size: 1.25rem; }
+  .ab-matchup { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+  .ab-prob { font-size: 1.5rem; }
+}
+
+/* Long one-word team names (e.g. AllYourBaseAreBelongToUs) can wrap on phones */
+.matchup-title, .card-title { overflow-wrap: anywhere; }
